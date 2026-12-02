@@ -6,6 +6,54 @@
  "language": "en-US",
  "items": [
   {
+   "id": "https://actionglobalnews.com/articles/colorado-prison-staffing-shortage-canon-city-pilot-hiring/",
+   "url": "https://actionglobalnews.com/articles/colorado-prison-staffing-shortage-canon-city-pilot-hiring/",
+   "title": "Colorado prisons hire faster under a $10.9 million pilot, but 1 in 8 jobs remain empty",
+   "summary": "The Colorado Department of Corrections hired 320 officers at six Cañon City prisons from July through November, up from 142 a year earlier. Workers elsewhere say 16-hour shifts, high turnover and long commutes are still the norm.",
+   "date_published": "2026-12-02T10:44:00-07:00",
+   "date_modified": "2026-12-02T10:44:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Colorado"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/gaia-data-release-4-two-billion-star-map-dormant-black-holes/",
+   "url": "https://actionglobalnews.com/articles/gaia-data-release-4-two-billion-star-map-dormant-black-holes/",
+   "title": "ESA's retired Gaia telescope releases its biggest map yet, with 23 newly found dormant black holes",
+   "summary": "Gaia Data Release 4 holds half of what the spacecraft collected over its mission. Besides a 3D map of nearly two billion stars, it adds 23 dormant black holes to the three Gaia had found before.",
+   "date_published": "2026-12-02T10:43:00-07:00",
+   "date_modified": "2026-12-02T10:43:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Science"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/ford-recalls-704152-escape-bronco-sport-carbon-monoxide/",
+   "url": "https://actionglobalnews.com/articles/ford-recalls-704152-escape-bronco-sport-carbon-monoxide/",
+   "title": "Ford recalls 704,152 Escape and Bronco Sport SUVs because exhaust can leak into the cabin at idle",
+   "summary": "A cracked weld in the catalytic converter can let untreated exhaust, including carbon monoxide, into the cabin during long idling. Ford told regulators it knows of two deaths that may be linked, and a permanent fix is not ready.",
+   "date_published": "2026-12-02T10:42:00-07:00",
+   "date_modified": "2026-12-02T10:42:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Business"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/warren-buffett-dies-at-96-berkshire-hathaway/",
+   "url": "https://actionglobalnews.com/articles/warren-buffett-dies-at-96-berkshire-hathaway/",
+   "title": "Warren Buffett, who built Berkshire Hathaway from a failing textile mill, dies at 96",
+   "summary": "Berkshire Hathaway said its chairman emeritus died peacefully on Tuesday. He had already handed the CEO job to Greg Abel and the chairmanship to his son Howard before his death.",
+   "date_published": "2026-12-02T10:41:00-07:00",
+   "date_modified": "2026-12-02T10:41:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Business"
+   ]
+  },
+  {
    "id": "https://actionglobalnews.com/articles/colorado-waste-diversion-rate-16-7-percent-2025-recycling-composting/",
    "url": "https://actionglobalnews.com/articles/colorado-waste-diversion-rate-16-7-percent-2025-recycling-composting/",
    "title": "Colorado kept 16.7% of its waste out of landfills in 2025, up a point, as composting grows",
@@ -435,54 +483,6 @@
    "image": "https://actionglobalnews.com/images/agn-og.jpg",
    "tags": [
     "Colorado"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/trump-xi-putin-three-way-meeting-apec-shenzhen-nuclear-talks/",
-   "url": "https://actionglobalnews.com/articles/trump-xi-putin-three-way-meeting-apec-shenzhen-nuclear-talks/",
-   "title": "Trump, Xi and Putin plan their first three-way meeting this week on the sidelines of the APEC summit in Shenzhen",
-   "summary": "The leaders of the three biggest nuclear powers have never met together. U.S. officials say the talks will center on nuclear weapons and that no agreement is expected.",
-   "date_published": "2026-11-15T10:42:00-07:00",
-   "date_modified": "2026-11-15T10:42:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "World"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/tesla-cybercab-orders-open-29990-299-monthly-subscription/",
-   "url": "https://actionglobalnews.com/articles/tesla-cybercab-orders-open-29990-299-monthly-subscription/",
-   "title": "Tesla has opened Cybercab orders to select customers at $29,990, with a $299 monthly fee needed to make the car drive",
-   "summary": "The two-seat car has no steering wheel or pedals, so it only runs inside the areas where Tesla already operates its robotaxi service. Federal regulators have not yet ruled on whether it meets safety standards.",
-   "date_published": "2026-11-15T10:41:00-07:00",
-   "date_modified": "2026-11-15T10:41:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Technology"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/us-flu-season-early-start-cdc-seven-states-high-activity/",
-   "url": "https://actionglobalnews.com/articles/us-flu-season-early-start-cdc-seven-states-high-activity/",
-   "title": "The U.S. flu season is off to an early start, with seven states already reporting high activity, CDC data show",
-   "summary": "Flu is spreading earlier than usual this fall, led by states in the South and West. Federal health officials estimate at least 2.6 million illnesses so far, and doctors expect more after Thanksgiving travel.",
-   "date_published": "2026-11-15T10:40:00-07:00",
-   "date_modified": "2026-11-15T10:40:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Health"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/nvidia-jensen-huang-resigns-colette-kress-interim-ceo/",
-   "url": "https://actionglobalnews.com/articles/nvidia-jensen-huang-resigns-colette-kress-interim-ceo/",
-   "title": "Jensen Huang has resigned as Nvidia's chief executive, and the stock has closed below a $4 trillion market value",
-   "summary": "He left immediately, four days after the board opened an investigation. Nvidia named its first board chair and will report quarterly results on Tuesday as planned.",
-   "date_published": "2026-11-14T10:49:00-07:00",
-   "date_modified": "2026-11-14T10:49:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Business"
    ]
   }
  ]

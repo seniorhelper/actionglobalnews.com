@@ -1,0 +1,33 @@
+{
+ "slug": "gaia-data-release-4-two-billion-star-map-dormant-black-holes",
+ "type": "brief",
+ "section": "Science",
+ "kicker": "Science · Brief",
+ "published": "2026-12-02T10:43:00-07:00",
+ "title": "Gaia's fourth data release maps 2 billion stars, 23 black holes",
+ "h1": "ESA's retired Gaia telescope releases its biggest map yet, with 23 newly found dormant black holes",
+ "description": "ESA's Gaia Data Release 4, out December 2, 2026, covers 2.8 billion objects and 1.5 trillion observations, adding 23 dormant black holes and thousands of possible planets.",
+ "standfirst": "Gaia Data Release 4 holds half of what the spacecraft collected over its mission. Besides a 3D map of nearly two billion stars, it adds 23 dormant black holes to the three Gaia had found before.",
+ "keywords": "Gaia DR4, Gaia data release 4, Milky Way map 2026, dormant black holes Gaia, ESA Gaia exoplanets, two billion star map",
+ "takeaways": [
+  "Gaia DR4 was released December 2, 2026, with 1.5 trillion observations of 2.8 billion stars and other objects.",
+  "It adds 23 dormant black holes to the 3 found before, including one of 37 solar masses and one about 650 light-years away.",
+  "The final release, DR5, with all 10.5 years of observations, is due no earlier than the end of 2030."
+ ],
+ "body": [
+  "<p>The European Space Agency on Wednesday, December 2, 2026, released the fourth catalogue from its Gaia space telescope, the most detailed survey yet of the Milky Way and its neighbors. ESA's <a href='https://www.esa.int/da/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond' target='_blank' rel='noopener nofollow'>announcement</a> calls Data Release 4 the mission's first principal release; the three earlier catalogues were intermediate.</p>",
+  "<h2>What is in the new catalogue?</h2>",
+  "<p>DR4 is built from 66 months of observations taken between July 2014 and January 2020, about half of what Gaia gathered. It holds more than 400 terabytes of data and 1.5 trillion measurements of 2.8 billion stars and other objects. Nearly two billion stars now have positions, motions, brightness and other properties, and more than 400 million variable stars are measured more precisely than ever, ESA said.</p>",
+  "<p>The headline finds include 23 new dormant black holes, detected by the wobble they cause in a companion star. Before this release Gaia had found three. All 23 are more than five times the mass of the Sun. One, at 37 solar masses, is the heaviest dormant black hole known, and another, about 650 light-years away, is the closest; its companion is a white dwarf. ESA also described a first broad census of giant planets more massive than Jupiter, with several thousand candidates, including one that may orbit a pair of stars. <a href='https://www.cbsnews.com/news/gaia-space-telescope-esa-image/' target='_blank' rel='noopener nofollow'>CBS News, citing the Associated Press</a>, put the candidate count at about 8,200, a figure that does not appear in ESA's release.</p>",
+  "<h2>What happens next</h2>",
+  "<p>Gaia launched in December 2013 and has finished observing; CBS reported that ESA moved it into a safe orbit around the Sun and switched it off. The data are open to researchers through the Gaia archive now. ESA says the final catalogue, DR5, covering all 10.5 years of observations, will come no sooner than the end of 2030. Johannes Sahlmann, ESA's Gaia project scientist, said the release marks the point where scientific exploration really begins.</p>"
+ ],
+ "sources": [
+  {"publisher": "European Space Agency", "title": "Gaia unveils two-billion-star map of our galaxy and beyond", "date": "December 2, 2026", "url": "https://www.esa.int/da/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"},
+  {"publisher": "CBS News (The Associated Press)", "title": "Telescope reveals \"goldmine of cosmic data\" and most comprehensive map yet of the galaxy", "date": "December 2, 2026", "url": "https://www.cbsnews.com/news/gaia-space-telescope-esa-image/"}
+ ],
+ "faq": [
+  {"q": "What is Gaia Data Release 4?", "a": "The fourth Gaia catalogue, released December 2, 2026, with 1.5 trillion observations of 2.8 billion objects from the first 66 months of the mission."},
+  {"q": "How many black holes did Gaia find?", "a": "DR4 adds 23 dormant black holes to the three Gaia had already found, all more than five times the Sun's mass."}
+ ]
+}
