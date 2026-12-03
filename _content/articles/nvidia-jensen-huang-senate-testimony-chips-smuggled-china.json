@@ -1,0 +1,36 @@
+{
+ "slug": "nvidia-jensen-huang-senate-testimony-chips-smuggled-china",
+ "type": "brief",
+ "section": "Technology",
+ "kicker": "Technology · Brief",
+ "published": "2026-12-03T12:56:00-07:00",
+ "title": "Nvidia's Huang tells Senate chips are being smuggled to China",
+ "h1": "Nvidia CEO Jensen Huang tells senators he believes the company's chips are being smuggled into China",
+ "description": "Nvidia CEO Jensen Huang told a Senate committee on December 3, 2026, that he believes its AI chips are being smuggled into China, reversing past denials.",
+ "standfirst": "In about three hours of testimony, Huang acknowledged chip smuggling publicly for the first time while saying Nvidia follows export rules. Senators from both parties questioned his judgment and called for subpoenas of Nvidia's board and the commerce secretary.",
+ "keywords": "Jensen Huang Senate testimony, Nvidia chips smuggled China, Senate Banking Committee Nvidia hearing, Megaspeed investigation, AI chip export controls, Tim Scott Elizabeth Warren Nvidia",
+ "takeaways": [
+  "Huang testified before the Senate Banking Committee for about three hours on December 3, 2026.",
+  "He said Nvidia put its customer Megaspeed on a no-sell list in June 2025; Megaspeed has denied wrongdoing.",
+  "The Justice Department has sent Nvidia subpoenas in export control investigations, NPR reported, citing a person familiar with the matter."
+ ],
+ "body": [
+  "<p>Nvidia chief executive Jensen Huang told the Senate Banking Committee on Thursday, December 3, 2026, that he believes computers containing the company's chips are being smuggled into China, his first public acknowledgment of something he had long denied, <a href='https://text.npr.org/nx-s1-6062183' target='_blank' rel='noopener nofollow'>NPR reported</a>. The roughly three-hour hearing came less than two weeks after <a href='/articles/nvidia-board-reinstates-jensen-huang-ceo/'>Nvidia's board reinstated him as CEO</a>.</p>",
+  "<h2>What did Huang say?</h2>",
+  "<p>\"Regretfully, I do believe that computers are being smuggled with our chips in it,\" Huang told senators, according to NPR. He said Nvidia follows U.S. export rules but cannot control how its chips move through the supply chain, and he pledged that the company would investigate. <a href='https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539' target='_blank' rel='noopener nofollow'>NBC News reported</a> that he denied Nvidia was directly responsible for the smuggling.</p>",
+  "<p>Much of the questioning concerned Megaspeed, a Singapore-based Nvidia customer under U.S. investigation over alleged chip diversion, and Huang's personal relationship with one of its executives, Alice Huang, whom U.S. officials say had contact with a Chinese spy agency. Huang said he learned of a government investigation into Megaspeed in 2024 and that Nvidia placed the company on a no-sell list in June 2025. He testified that the relationship began in late 2024 and ended in late 2025 or early 2026, and said he never suspected her of intelligence links. Megaspeed has denied wrongdoing, NPR reported.</p>",
+  "<h2>How did senators respond?</h2>",
+  "<p>Lawmakers from both parties questioned his judgment. \"If advanced chips are going to China, that door must be slammed shut,\" committee chairman Tim Scott, a South Carolina Republican, said in his opening statement, according to NBC News. Sen. Elizabeth Warren of Massachusetts, the panel's top Democrat, pressed Huang on his earlier assurances that there was no evidence of diversion. Senators called for subpoenas of Nvidia's board of directors and Commerce Secretary Howard Lutnick, NPR reported.</p>",
+  "<p>Huang also said he spoke with President Trump and Vice President JD Vance during the 11 days he was not CEO, and that Vance offered to give Nvidia's board assurances about his return, according to both outlets.</p>",
+  "<h2>What happens next</h2>",
+  "<p>The Justice Department has sent Nvidia subpoenas as part of investigations into possible export control violations, NPR reported, citing a person familiar with the matter who said the company is cooperating and is not viewed as a target. Huang told senators he was not privy to the details of investigations into Megaspeed.</p>"
+ ],
+ "sources": [
+  {"publisher": "NPR", "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony", "date": "December 3, 2026", "url": "https://text.npr.org/nx-s1-6062183"},
+  {"publisher": "NBC News", "title": "Nvidia CEO says his affair with suspected spy went on after he learned of China chip smuggling", "date": "December 3, 2026", "url": "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539"}
+ ],
+ "faq": [
+  {"q": "Did Jensen Huang admit Nvidia chips are being smuggled into China?", "a": "Yes. He told the Senate Banking Committee on December 3, 2026, that he believes computers with Nvidia chips are being smuggled, while saying Nvidia follows U.S. export rules and was not directly responsible."},
+  {"q": "What is Megaspeed?", "a": "A Singapore-based Nvidia customer under U.S. investigation over alleged diversion of AI chips to China. Nvidia put it on a no-sell list in June 2025, and Megaspeed has denied wrongdoing."}
+ ]
+}
