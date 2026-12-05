@@ -1,0 +1,36 @@
+{
+ "slug": "november-2026-jobs-report-payrolls-fall-6000-unemployment-4-percent",
+ "type": "brief",
+ "section": "Business",
+ "kicker": "Business · Brief",
+ "published": "2026-12-05T12:55:00-07:00",
+ "title": "November jobs report: payrolls fall 6,000, unemployment 4.0%",
+ "h1": "U.S. employers cut 6,000 jobs in November as the unemployment rate slipped to 4.0%",
+ "description": "The November 2026 jobs report, released December 4, showed payrolls down 6,000, unemployment at 4.0% and 78,000 jobs revised away from September and October.",
+ "standfirst": "The Labor Department's November report showed hiring stalled across every major industry, far short of forecasts. The jobless rate fell, but partly because people left the labor force, and the report lands days before the Federal Reserve's December 9 decision.",
+ "keywords": "November 2026 jobs report, nonfarm payrolls November 2026, unemployment rate 4.0 percent, BLS employment situation, jobs report revisions, Fed rate decision December 9, average hourly earnings",
+ "takeaways": [
+  "Nonfarm payrolls changed by -6,000 in November; FactSet had forecast a gain of 90,000, CBS News reported.",
+  "The unemployment rate edged down to 4.0% from 4.1%, and September and October were revised down by a combined 78,000 jobs.",
+  "Average hourly earnings rose 0.2% to $38.10, up 3.0% from a year earlier. The next report is due January 8, 2027."
+ ],
+ "body": [
+  "<p>U.S. employers shed 6,000 jobs in November, the <a href='https://www.bls.gov/news.release/empsit.nr0.htm' target='_blank' rel='noopener nofollow'>Bureau of Labor Statistics reported</a> on Friday, December 4. The agency described payrolls as essentially unchanged and said no major industry posted a meaningful gain or loss. Over the prior 12 months, the economy had added an average of 67,000 jobs a month.</p>",
+  "<p>The result missed expectations by a wide margin. <a href='https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/' target='_blank' rel='noopener nofollow'>CBS News reported</a> that forecasters surveyed by FactSet had looked for about 90,000 new jobs.</p>",
+  "<h2>Why did unemployment fall if hiring stalled?</h2>",
+  "<p>The jobless rate slipped to 4.0% from 4.1% in October, with 6.9 million people unemployed. A year earlier the rate was 4.5%. CBS News said much of the decline came from people leaving the labor force rather than finding work, citing Labor Department data showing the labor force shrank by 178,000 from October to November. Labor force participation held at 61.8%, according to the BLS.</p>",
+  "<h2>Which industries moved?</h2>",
+  "<p>Health care added 17,000 jobs, below its 12-month average of 30,000. Manufacturing added 13,000 and is up 117,000 since a low in December 2025. Couriers and messengers lost 22,000 jobs, and financial activities employment is down 129,000 from its May 2025 peak, the BLS said.</p>",
+  "<p>Earlier months were also weaker than first reported. September's gain was cut from 60,000 to 3,000 and October's from 165,000 to 144,000, a combined reduction of 78,000. Average hourly earnings rose 8 cents, or 0.2%, to $38.10, a 3.0% gain over 12 months.</p>",
+  "<h2>What happens next</h2>",
+  "<p>The report was the last major data release before the Federal Reserve's December 9 rate decision. CBS News reported that CME Group's FedWatch tool showed a 95% chance of a quarter-point increase after the release. Our earlier coverage of the <a href='/articles/october-2026-jobs-report-165000-unemployment-4-1-percent/'>October jobs report</a> has the prior month's figures. The December report is scheduled for January 8, 2027, and will include annual revisions to household survey data.</p>"
+ ],
+ "sources": [
+  {"publisher": "U.S. Bureau of Labor Statistics", "title": "The Employment Situation - November 2026", "date": "December 4, 2026", "url": "https://www.bls.gov/news.release/empsit.nr0.htm"},
+  {"publisher": "CBS News", "title": "U.S. labor market unexpectedly shed 6,000 jobs in November, defying forecasts for a gain of 90,000", "date": "December 4, 2026", "url": "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/"}
+ ],
+ "faq": [
+  {"q": "How many jobs were added in November 2026?", "a": "None, on net. The BLS estimated nonfarm payrolls changed by -6,000, which it described as essentially unchanged."},
+  {"q": "What was the unemployment rate in November 2026?", "a": "The unemployment rate was 4.0%, down slightly from 4.1% in October."}
+ ]
+}
