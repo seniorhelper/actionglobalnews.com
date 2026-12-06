@@ -6,6 +6,42 @@
  "language": "en-US",
  "items": [
   {
+   "id": "https://actionglobalnews.com/articles/jim-mora-sues-colorado-state-after-firing-for-cause/",
+   "url": "https://actionglobalnews.com/articles/jim-mora-sues-colorado-state-after-firing-for-cause/",
+   "title": "Fired football coach Jim Mora sues Colorado State and chancellor Tony Frank",
+   "summary": "The lawsuit, filed in Larimer County District Court, says CSU built a case against Mora to avoid paying about $8 million owed for a firing without cause. The university says it stands by the decision and will fight the claims.",
+   "date_published": "2026-12-06T16:56:00-07:00",
+   "date_modified": "2026-12-06T16:56:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Colorado"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/china-fujian-expressway-tunnel-fire-kills-26-bus-passengers/",
+   "url": "https://actionglobalnews.com/articles/china-fujian-expressway-tunnel-fire-kills-26-bus-passengers/",
+   "title": "Truck fire in a Chinese expressway tunnel kills 26 people trapped on a bus behind it",
+   "summary": "Chinese state media say a truck's tires caught fire inside a tunnel in Fujian province and the driver drove off with the cab, leaving the burning trailer behind. All 26 people who died were on a long-distance bus stopped behind it.",
+   "date_published": "2026-12-06T16:53:00-07:00",
+   "date_modified": "2026-12-06T16:53:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "World"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/us-stock-exchanges-launch-23-5-overnight-trading-nasdaq-nyse-arca/",
+   "url": "https://actionglobalnews.com/articles/us-stock-exchanges-launch-23-5-overnight-trading-nasdaq-nyse-arca/",
+   "title": "U.S. stock exchanges open an overnight session, moving trading to 23 hours a day, five days a week",
+   "summary": "Nasdaq and NYSE Arca add a 9 p.m. to 4 a.m. Eastern session beginning Sunday night. The regular 9:30 a.m. to 4 p.m. day is unchanged, and many traders say they will not staff the new hours.",
+   "date_published": "2026-12-06T16:50:00-07:00",
+   "date_modified": "2026-12-06T16:50:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Business"
+   ]
+  },
+  {
    "id": "https://actionglobalnews.com/articles/cities-incident-command-medicaid-work-requirements-boston-portland/",
    "url": "https://actionglobalnews.com/articles/cities-incident-command-medicaid-work-requirements-boston-portland/",
    "title": "Boston and Portland are running Medicaid work requirements like an emergency, using disaster incident command",
@@ -447,42 +483,6 @@
    "image": "https://actionglobalnews.com/images/agn-og.jpg",
    "tags": [
     "Colorado"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/business-email-compromise-payment-fraud-controls-small-business/",
-   "url": "https://actionglobalnews.com/articles/business-email-compromise-payment-fraud-controls-small-business/",
-   "title": "Fake invoices cost businesses $3 billion last year. How business email compromise works, and the controls that stop it",
-   "summary": "Business email compromise was the second-costliest crime reported to the FBI in 2025, with more than $3 billion in losses. It often needs no sophisticated hacking, and the defenses that work best cost very little.",
-   "date_published": "2026-11-17T09:20:00-07:00",
-   "date_modified": "2026-11-17T09:20:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Small Business"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/spf-dkim-dmarc-email-authentication-small-business-2026/",
-   "url": "https://actionglobalnews.com/articles/spf-dkim-dmarc-email-authentication-small-business-2026/",
-   "title": "SPF, DKIM and DMARC explained: the email authentication rules a small business now has to meet",
-   "summary": "Gmail, Yahoo and Outlook.com now treat email authentication as a condition of delivery, and Gmail has been ramping up rejections since November 2025. Here is what the three records do, what each provider demands, and how to set them up without breaking your own mail.",
-   "date_published": "2026-11-17T09:10:00-07:00",
-   "date_modified": "2026-11-17T09:10:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Technology"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/stop-form-spam-bots-small-business-website/",
-   "url": "https://actionglobalnews.com/articles/stop-form-spam-bots-small-business-website/",
-   "title": "Bots now outnumber people online. How a small business can keep them out of its contact forms",
-   "summary": "More than half of all web traffic is now automated, and contact forms are among the first things bots find. The fixes are mostly cheap. The one most sites get wrong is invisible to the owner.",
-   "date_published": "2026-11-17T09:00:00-07:00",
-   "date_modified": "2026-11-17T09:00:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Technology"
    ]
   }
  ]

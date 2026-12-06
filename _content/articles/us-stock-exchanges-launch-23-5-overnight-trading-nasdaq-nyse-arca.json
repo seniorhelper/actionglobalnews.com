@@ -1,0 +1,34 @@
+{
+ "slug": "us-stock-exchanges-launch-23-5-overnight-trading-nasdaq-nyse-arca",
+ "type": "brief",
+ "section": "Business",
+ "kicker": "Business · Brief",
+ "published": "2026-12-06T16:50:00-07:00",
+ "title": "Nasdaq and NYSE Arca start 23/5 overnight stock trading",
+ "h1": "U.S. stock exchanges open an overnight session, moving trading to 23 hours a day, five days a week",
+ "description": "Starting Sunday, December 6, 2026 at 9 p.m. ET, Nasdaq and NYSE Arca add an overnight stock session, putting U.S. equities on a 23-hour, five-day schedule.",
+ "standfirst": "Nasdaq and NYSE Arca add a 9 p.m. to 4 a.m. Eastern session beginning Sunday night. The regular 9:30 a.m. to 4 p.m. day is unchanged, and many traders say they will not staff the new hours.",
+ "keywords": "23/5 trading, overnight stock trading, Nasdaq overnight session, NYSE Arca overnight trading, extended hours trading, 24 hour stock market",
+ "takeaways": [
+  "From 9 p.m. ET on Sunday, December 6, 2026, Nasdaq and NYSE Arca run an overnight session until 4 a.m., Sunday through Thursday nights.",
+  "The 8 p.m. to 9 p.m. hour is kept for technical work, so exchange trading runs 23 hours a day, five days a week.",
+  "Axios, citing SEC data, says less than 1% of daily U.S. stock volume traded overnight as of August 2026."
+ ],
+ "body": [
+  "<p>Two major U.S. stock exchanges begin trading shares through the night on Sunday, December 6, 2026. According to <a href='https://www.axios.com/2026/12/04/overnight-trading-stocks-sec' target='_blank' rel='noopener nofollow'>Axios</a>, Nasdaq and NYSE Arca open a new session at 9 p.m. Eastern that lasts until 4 a.m., and it will run Sunday through Thursday nights. Added to the existing pre-market, regular and after-hours windows, that puts exchange trading in U.S. stocks on a schedule of 23 hours a day, five days a week, a setup the industry calls 23/5.</p>",
+  "<h2>What changes and what stays the same?</h2>",
+  "<p>The 9:30 a.m. to 4 p.m. Eastern session, with its opening and closing bells, stays in place. Pre-market trading already starts at 4 a.m. and after-hours trading ends at 8 p.m.; Axios reports the 8 p.m. to 9 p.m. hour will be set aside for technical maintenance. Overnight trades were already possible on private venues called alternative trading systems, but the exchange session brings public quotes and trade reports. Axios says the consolidated record of prices, known as the tape, will cover the overnight hours starting Sunday.</p>",
+  "<h2>Why are exchanges doing this?</h2>",
+  "<p><a href='https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it' target='_blank' rel='noopener nofollow'>NPR</a> reports that the exchanges are responding in part to crypto and prediction markets that never close, and to growing demand from overseas investors, especially in Asia, whose daytime falls during U.S. night hours. Overnight volume is still small. Axios, citing SEC data, says less than 1% of an average day's trading happened overnight as of August 2026, though that volume was up 359% from a year earlier.</p>",
+  "<h2>Will it matter for ordinary investors?</h2>",
+  "<p>Probably not much at first. NPR notes that most Americans hold stocks through 401(k) plans and mutual funds. It cites a Bloomberg Intelligence survey finding more than three-quarters of stock traders oppose overnight trading, and a Crisil Coalition Greenwich survey showing most institutional investors do not plan to staff those hours. Analysts quoted by NPR warn that thin overnight markets can swing more sharply, and that individual traders may be trading against professionals with better data. Exchanges and regulators will be watching how the first weeks go.</p>"
+ ],
+ "sources": [
+  {"publisher": "Axios", "title": "Overnight stock trading is coming: what to know", "date": "December 4, 2026", "url": "https://www.axios.com/2026/12/04/overnight-trading-stocks-sec"},
+  {"publisher": "NPR", "title": "It's called '23/5' — and it marks a big change for stocks in the US", "date": "December 6, 2026", "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it"}
+ ],
+ "faq": [
+  {"q": "What are the new overnight stock trading hours?", "a": "Nasdaq and NYSE Arca run an overnight session from 9 p.m. to 4 a.m. Eastern, Sunday through Thursday nights, starting December 6, 2026."},
+  {"q": "Do regular market hours change?", "a": "No. The core session still runs from 9:30 a.m. to 4 p.m. Eastern with the usual opening and closing bells."}
+ ]
+}
