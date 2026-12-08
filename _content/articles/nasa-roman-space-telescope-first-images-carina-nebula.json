@@ -1,0 +1,36 @@
+{
+ "slug": "nasa-roman-space-telescope-first-images-carina-nebula",
+ "type": "brief",
+ "section": "Science",
+ "kicker": "Science · Brief",
+ "published": "2026-12-08T12:23:00-07:00",
+ "title": "NASA releases first images from the Roman Space Telescope",
+ "h1": "NASA shows the first seven images from the Nancy Grace Roman Space Telescope",
+ "description": "NASA released the first seven images from the Nancy Grace Roman Space Telescope on December 7, 2026, including a billion-pixel view of the Carina Nebula.",
+ "standfirst": "The wide-field observatory launched on August 30 and is built to survey huge areas of sky quickly. NASA says the largest of the new images holds more than 10 billion pixels.",
+ "keywords": "Roman Space Telescope first images, Nancy Grace Roman Space Telescope, Carina Nebula Roman image, NASA Roman telescope, dark energy telescope, Jared Isaacman",
+ "takeaways": [
+  "NASA unveiled seven Roman images on Monday, December 7, 2026, at the American Geophysical Union meeting in San Francisco.",
+  "Roman put together its Carina Nebula mosaic in 9 hours; NASA says earlier telescopes would have needed more than a month.",
+  "A Milky Way core mosaic contains 300 million stars, and the largest image tops 10 billion pixels."
+ ],
+ "body": [
+  "<p>NASA has published the first pictures from its Nancy Grace Roman Space Telescope. Seven views were unveiled on Monday, December 7, 2026, at the American Geophysical Union's annual meeting in San Francisco, according to a <a href='https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/' target='_blank' rel='noopener nofollow'>NASA news release</a>. The agency says the largest image contains more than 10 billion pixels.</p>",
+  "<h2>What do the images show?</h2>",
+  "<p>The set includes a billion-pixel view of part of the Carina Nebula Complex. NASA says Roman assembled that mosaic in 9 hours, while earlier telescopes would have needed more than a month to cover the same area in similar detail. An Orion Nebula image that joins eight fields of view took 10 hours.</p>",
+  "<p>Roman also spent about 28 hours on the Large Magellanic Cloud, a satellite galaxy of the Milky Way, collecting 2.5 terabytes of data and capturing 10 to 15 million stars, NASA says. A mosaic of the Milky Way's core stitches together 28 fields of view and contains 300 million stars.</p>",
+  "<h2>Why does Roman matter?</h2>",
+  "<p>The telescope launched on August 30 and works from a point about a million miles from Earth, <a href='https://text.npr.org/nx-s1-6062505' target='_blank' rel='noopener nofollow'>NPR reported</a>. Its field of view is at least 100 times larger than the Hubble Space Telescope's, which lets it map wide areas fast and return to the same patch of sky again and again to watch for changes.</p>",
+  "<p>NASA says the mission is meant to study dark energy and dark matter and to find planets beyond the solar system. NPR reported that scientists have confirmed more than 6,000 exoplanets so far and expect Roman to find close to 100,000. The observatory is also testing a coronagraph, a device that blocks a star's light so that planets near it can be imaged directly.</p>",
+  "<h2>What happens next?</h2>",
+  "<p>NASA Administrator Jared Isaacman said in the release that the first images are \"only the beginning.\" NPR reported that Roman gathers roughly one and a half terabytes of data a day, and that its launch on a SpaceX Falcon Heavy was precise enough to leave fuel for at least 22 years of operation. Lessons from the coronagraph test are expected to feed into the design of NASA's planned Habitable Worlds Observatory.</p>"
+ ],
+ "sources": [
+  {"publisher": "NASA", "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope", "date": "December 7, 2026", "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"},
+  {"publisher": "NPR", "title": "First images from NASA's Roman Space Telescope capture the universe like never before", "date": "December 7, 2026", "url": "https://text.npr.org/nx-s1-6062505"}
+ ],
+ "faq": [
+  {"q": "When did NASA release the first Roman Space Telescope images?", "a": "NASA unveiled seven images on Monday, December 7, 2026, at the American Geophysical Union annual meeting in San Francisco."},
+  {"q": "How is Roman different from Hubble?", "a": "Roman's field of view is at least 100 times larger than Hubble's, so it can survey wide areas of sky much faster."}
+ ]
+}

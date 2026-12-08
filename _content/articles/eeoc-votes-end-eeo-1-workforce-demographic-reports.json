@@ -1,0 +1,36 @@
+{
+ "slug": "eeoc-votes-end-eeo-1-workforce-demographic-reports",
+ "type": "brief",
+ "section": "Business",
+ "kicker": "Business · Brief",
+ "published": "2026-12-08T12:20:00-07:00",
+ "title": "EEOC votes 2-1 to end EEO-1 workforce demographic reports",
+ "h1": "The EEOC votes to end the 60-year-old rule that made large employers report workers' race and sex",
+ "description": "The EEOC voted 2-1 on December 8, 2026, to end the annual EEO-1 report, which has required large companies to file workforce race and sex data since 1966.",
+ "standfirst": "The commission's Republican majority says the yearly data collection is not needed to enforce anti-discrimination law and has been misused. The lone Democratic commissioner says dropping it will make discrimination harder to prove.",
+ "keywords": "EEOC EEO-1 report ended, EEO-1 data collection, Andrea Lucas EEOC, Kalpana Kotagal, workforce demographic reporting, federal employee discrimination complaints rule",
+ "takeaways": [
+  "The EEOC voted 2-1 on Tuesday, December 8, 2026, to end the annual EEO-1 report, which began in 1966.",
+  "Chair Andrea Lucas says the agency can still subpoena demographic data during an investigation.",
+  "On Monday, December 7, the EEOC also approved a final rule, 2-1, changing how federal workers pursue discrimination complaints."
+ ],
+ "body": [
+  "<p>The U.S. Equal Employment Opportunity Commission voted 2-1 on Tuesday, December 8, 2026, to stop requiring large companies to report the race, ethnicity and sex of their workers every year, <a href='https://text.npr.org/nx-s1-6069289' target='_blank' rel='noopener nofollow'>NPR reported</a>. The filing, known as the EEO-1 report, breaks a company's workforce down by job category and has been collected since 1966.</p>",
+  "<h2>Why is the EEOC ending the report?</h2>",
+  "<p>Chair Andrea Lucas has argued that the yearly collection is not needed to enforce federal anti-discrimination law and may push employers to discriminate against people who are not counted as minorities. NPR reported that Lucas told Tuesday's commission meeting the reports raise serious constitutional concerns. She has also said some companies misused the figures, including by tying hiring and promotion decisions to diversity targets, and that the agency can still subpoena demographic data when it investigates an employer.</p>",
+  "<h2>What do opponents say?</h2>",
+  "<p>Kalpana Kotagal, the commission's only Democrat, voted no. \"Erasing data won't erase discrimination. It will make it harder to prove,\" she said, according to NPR. Karla Gilbride, who was the agency's general counsel during the Biden administration, told NPR the data helped investigators decide quickly which employers to look at, and that enforcement will be slower and more laborious without it. NPR noted that the reports alone usually do not prove discrimination, but they are often among the first things investigators check.</p>",
+  "<h2>What else changed this week?</h2>",
+  "<p>On Monday, December 7, the commission voted 2-1 to approve a final rule that rewrites the complaint process for federal employees and job applicants, according to an <a href='https://www.eeoc.gov/newsroom/eeoc-adopts-final-rule-improve-workplace-discrimination-complaint-process-federal' target='_blank' rel='noopener nofollow'>EEOC news release</a>. The agency says the rule replaces mandatory pre-complaint counseling with a \"request for resolution\" step, adopts a plausibility standard for complaints and sends class claims to federal courts. It says it received about 1,727 comments on the proposal it published in August 2026.</p>",
+  "<p>NPR reported that federal workers can still ask for a hearing before an administrative judge but are no longer guaranteed one, and that the agency puts the current average at 442 days for the hearing process. Kotagal dissented on that vote as well, saying the changes would weaken federal workers' access to justice.</p>",
+  "<p>This brief reports what the commission decided. Employers with questions about their own filing duties should check the EEOC's official guidance.</p>"
+ ],
+ "sources": [
+  {"publisher": "NPR", "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex", "date": "December 8, 2026", "url": "https://text.npr.org/nx-s1-6069289"},
+  {"publisher": "U.S. Equal Employment Opportunity Commission", "title": "EEOC Adopts Final Rule to Improve Workplace Discrimination Complaint Process for Federal Employees and Applicants", "date": "December 7, 2026", "url": "https://www.eeoc.gov/newsroom/eeoc-adopts-final-rule-improve-workplace-discrimination-complaint-process-federal"}
+ ],
+ "faq": [
+  {"q": "What is the EEO-1 report?", "a": "It is an annual filing, collected since 1966, in which large companies report the race, ethnicity and sex of their workers by job category. The EEOC voted 2-1 on December 8, 2026, to end the requirement."},
+  {"q": "Can the EEOC still get workforce demographic data?", "a": "Chair Andrea Lucas says the agency can still subpoena demographic data as part of an investigation."}
+ ]
+}
