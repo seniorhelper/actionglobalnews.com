@@ -6,6 +6,54 @@
  "language": "en-US",
  "items": [
   {
+   "id": "https://actionglobalnews.com/articles/usaid-freeze-zambia-hiv-deaths-rose-26-percent-nber-study/",
+   "url": "https://actionglobalnews.com/articles/usaid-freeze-zambia-hiv-deaths-rose-26-percent-nber-study/",
+   "title": "Deaths among people on HIV treatment rose 26% in USAID-supported parts of Zambia after the 2025 aid freeze, a study finds",
+   "summary": "Researchers compared Zambian provinces served by USAID, where HIV programs stopped for months, with provinces served by the CDC, where the disruption was brief. It is the first estimate built from recorded deaths rather than projections.",
+   "date_published": "2026-12-09T11:50:00-07:00",
+   "date_modified": "2026-12-09T11:50:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Health"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/houthi-strike-kingdom-tower-riyadh-13-injured/",
+   "url": "https://actionglobalnews.com/articles/houthi-strike-kingdom-tower-riyadh-13-injured/",
+   "title": "A Houthi strike hits Riyadh's Kingdom Tower, injuring 13, as air raids pound Houthi-held Yemen",
+   "summary": "The landmark 302-meter tower, owned by Kingdom Holding Company, was hit early Wednesday after a Houthi warning to evacuate. Air strikes on Houthi-controlled Yemen intensified the same day.",
+   "date_published": "2026-12-09T11:45:00-07:00",
+   "date_modified": "2026-12-09T11:45:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "World"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/dragos-turntag-ics-malware-struvite-water-utility-plc-attacks/",
+   "url": "https://actionglobalnews.com/articles/dragos-turntag-ics-malware-struvite-water-utility-plc-attacks/",
+   "title": "July's attacks on U.S. water utilities were wider than known, Dragos says, naming new industrial malware TURNTAG",
+   "summary": "Industrial cybersecurity firm Dragos says the hackers behind July's lockouts at U.S. water plants also ran a quieter second wave that changed controller settings. The tool needed no exploit and no stolen passwords, only controllers reachable from the internet.",
+   "date_published": "2026-12-09T11:40:00-07:00",
+   "date_modified": "2026-12-09T11:40:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Technology"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/blm-leases-roan-plateau-oil-gas-parcels-colorado-december-sale/",
+   "url": "https://actionglobalnews.com/articles/blm-leases-roan-plateau-oil-gas-parcels-colorado-december-sale/",
+   "title": "BLM leases four Roan Plateau parcels for oil and gas drilling over objections from Colorado and conservation groups",
+   "summary": "The Bureau of Land Management sold leases on four Roan Plateau parcels that hold elk calving habitat, a rare cutthroat trout population and state-protected streams. Most of the other land offered in the same auction drew no bids.",
+   "date_published": "2026-12-09T11:35:00-07:00",
+   "date_modified": "2026-12-09T11:35:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Colorado"
+   ]
+  },
+  {
    "id": "https://actionglobalnews.com/articles/colorado-economic-outlook-2027-leeds-forecast-13500-jobs/",
    "url": "https://actionglobalnews.com/articles/colorado-economic-outlook-2027-leeds-forecast-13500-jobs/",
    "title": "CU economists forecast 13,500 new Colorado jobs in 2027 after two flat years",
@@ -435,54 +483,6 @@
    "image": "https://actionglobalnews.com/images/agn-og.jpg",
    "tags": [
     "World"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/colorado-judge-holds-ice-officials-contempt-re-arrests/",
-   "url": "https://actionglobalnews.com/articles/colorado-judge-holds-ice-officials-contempt-re-arrests/",
-   "title": "A federal judge in Colorado found ICE officials in contempt for re-arresting immigrants moments after courts ordered them freed",
-   "summary": "U.S. District Judge Charlotte Sweeney found that top Colorado immigration officials defied release orders by detaining people again within minutes. She declined to punish them because ICE has stopped, but warned she could reopen the matter.",
-   "date_published": "2026-11-19T12:20:00-07:00",
-   "date_modified": "2026-11-19T12:20:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Colorado"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/colorado-federal-review-foster-care-safety-improvement-plan/",
-   "url": "https://actionglobalnews.com/articles/colorado-federal-review-foster-care-safety-improvement-plan/",
-   "title": "A federal review found Colorado fell short on six of seven child welfare outcomes, and an improvement plan is due in December",
-   "summary": "The Children's Bureau rated Colorado statistically worse than national performance on two key safety measures. State officials say they welcome the review, and the state's improvement plan goes to federal officials next month.",
-   "date_published": "2026-11-18T07:18:00-07:00",
-   "date_modified": "2026-11-18T07:18:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Colorado"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/target-third-quarter-2026-sales-rise-raises-outlook/",
-   "url": "https://actionglobalnews.com/articles/target-third-quarter-2026-sales-rise-raises-outlook/",
-   "title": "Target's third-quarter sales rose 7.1% on stronger customer traffic, and the retailer raised its full-year forecast",
-   "summary": "A 5% rise in customer transactions helped the retailer beat Wall Street's sales expectations. Tariff refunds added 50 cents to quarterly earnings per share and also lifted the full-year outlook.",
-   "date_published": "2026-11-18T07:17:00-07:00",
-   "date_modified": "2026-11-18T07:17:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Business"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/california-dmv-bars-waymo-freeways-imminent-hazard/",
-   "url": "https://actionglobalnews.com/articles/california-dmv-bars-waymo-freeways-imminent-hazard/",
-   "title": "California has barred Waymo's driverless cars from its freeways, and the company has paused freeway rides nationwide",
-   "summary": "State regulators called the robotaxis an imminent hazard after vehicles entered an active construction closure near Burlingame. Waymo says it is working to resume freeway service, and rides on surface streets continue.",
-   "date_published": "2026-11-18T07:16:00-07:00",
-   "date_modified": "2026-11-18T07:16:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Technology"
    ]
   }
  ]

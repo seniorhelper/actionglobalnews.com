@@ -1,0 +1,34 @@
+{
+ "slug": "usaid-freeze-zambia-hiv-deaths-rose-26-percent-nber-study",
+ "type": "brief",
+ "section": "Health",
+ "kicker": "Health · Brief",
+ "published": "2026-12-09T11:50:00-07:00",
+ "title": "Study: HIV deaths in Zambia rose 26% after 2025 U.S. aid freeze",
+ "h1": "Deaths among people on HIV treatment rose 26% in USAID-supported parts of Zambia after the 2025 aid freeze, a study finds",
+ "description": "A working paper published by the NBER in 2026 finds deaths rose 26% among Zambians on HIV treatment in USAID-backed areas a year after the 2025 U.S. aid freeze.",
+ "standfirst": "Researchers compared Zambian provinces served by USAID, where HIV programs stopped for months, with provinces served by the CDC, where the disruption was brief. It is the first estimate built from recorded deaths rather than projections.",
+ "keywords": "USAID cuts HIV deaths Zambia, PEPFAR freeze study, NBER working paper 36054, Dean Karlan Zambia study, HIV mortality aid freeze, foreign aid cuts deaths",
+ "takeaways": [
+  "After one year, deaths rose 26% among people on HIV treatment in USAID-supported areas (95% confidence interval 8% to 45%).",
+  "HIV-positive pregnant women rose 14%, and HIV tests fell by 173,000 in the first three months after the freeze.",
+  "The paper has not been peer reviewed; the State Department pointed to $1.52 billion in planned U.S. health aid to Zambia."
+ ],
+ "body": [
+  "<p>Deaths among people receiving HIV treatment rose 26% in the parts of Zambia where USAID ran HIV programs, a year after the U.S. froze foreign aid in January 2025, according to a working paper distributed by the National Bureau of Economic Research. <a href='https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia' target='_blank' rel='noopener nofollow'>NPR reported</a> on December 8 that it is the first study to measure the effect of the cuts with recorded deaths instead of models.</p>",
+  "<h2>How did researchers measure it?</h2>",
+  "<p>The <a href='https://econpapers.repec.org/RePEc:nbr:nberwo:36054' target='_blank' rel='noopener nofollow'>paper</a>, by Torsten Figueiredo Walter, Dean Karlan, Niclas Moneke, Ana Radu and Khozya Zyambo, uses a split in how U.S. HIV aid reached Zambia. USAID covered southern provinces and the Centers for Disease Control and Prevention covered northern ones. Karlan, USAID's former chief economist, told NPR that USAID programs stopped for several months while CDC's disruption lasted roughly a week or two. Comparing data from all Zambian health facilities in the two regions let the team separate the freeze from other changes.</p>",
+  "<h2>What did they find?</h2>",
+  "<p>The abstract reports a 26% rise in deaths among people on antiretroviral therapy after one year, with a 95% confidence interval of 8% to 45%, and a 14% rise in HIV-positive pregnant women. NPR reported that HIV tests fell by 173,000 in the first three months, a 22% drop, and that people starting preventive treatment fell from 26,200 to 14,800. Tuberculosis cases rose 21%. The researchers found that 625 people who had been getting HIV treatment through USAID programs died by April 2026, a figure Karlan said is likely too low because many deaths go unrecorded.</p>",
+  "<h2>What happens next</h2>",
+  "<p>The paper has not been peer reviewed, a point the State Department made to NPR. The department said it takes the reports seriously and cited $1.52 billion in planned U.S. health assistance to Zambia under an October agreement. People living with HIV should talk with their clinic about any break in treatment.</p>"
+ ],
+ "sources": [
+  {"publisher": "NPR", "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts", "date": "December 8, 2026", "url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia"},
+  {"publisher": "National Bureau of Economic Research (via EconPapers)", "title": "Mortality Effects of the 2025 US Aid Freeze: Evidence from Zambia", "date": "November 2026", "url": "https://econpapers.repec.org/RePEc:nbr:nberwo:36054"}
+ ],
+ "faq": [
+  {"q": "How much did HIV deaths rise in Zambia after the USAID freeze?", "a": "The NBER working paper finds a 26% rise in deaths among people on HIV treatment in USAID-supported areas after one year."},
+  {"q": "Has the Zambia study been peer reviewed?", "a": "No. It is an NBER working paper, which has not gone through peer review."}
+ ]
+}
