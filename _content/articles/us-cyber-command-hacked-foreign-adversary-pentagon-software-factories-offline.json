@@ -1,0 +1,33 @@
+{
+ "slug": "us-cyber-command-hacked-foreign-adversary-pentagon-software-factories-offline",
+ "type": "brief",
+ "section": "Technology",
+ "kicker": "Technology · Brief",
+ "published": "2026-12-11T09:13:00-07:00",
+ "title": "US Cyber Command hacked by foreign adversary, reports say",
+ "h1": "US Cyber Command was hacked by a foreign adversary, reports say, as the Pentagon keeps software platforms offline",
+ "description": "NBC News reported December 10, 2026, that a foreign adversary hacked two US Cyber Command networks. The Pentagon says separate outages are planned upgrades.",
+ "standfirst": "Two people familiar with the incident described the breach to NBC News. Nextgov/FCW reported that an AI hacking tool may have been involved and that the Defense Department took several software development platforms offline last week.",
+ "keywords": "US Cyber Command hack, Pentagon cyberattack December 2026, software factories offline, Platform One, Cloud One, Artex AI hacking tool, Defense Department breach, federal agency hacks",
+ "takeaways": [
+  "NBC News reported on December 10, 2026, that hackers recently accessed two US Cyber Command networks, citing two people familiar with the incident.",
+  "Nextgov/FCW reported the attackers may have used an offshoot of Artex, an AI-backed hacking tool; what data was accessed is not clear.",
+  "The Defense Department says outages at its software platforms are planned upgrades with no effect on critical missions."
+ ],
+ "body": [
+  "<p>US Cyber Command, the military organization that runs American cyber operations, was recently hacked by a foreign adversary, <a href='https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881' target='_blank' rel='noopener nofollow'>NBC News reported</a> on Thursday, December 10, citing two people familiar with the incident. NBC said the hackers accessed two Cyber Command networks and tried to target software platforms used by the Pentagon. It called the breach the latest in a series at federal agencies in recent weeks.</p>",
+  "<h2>Who is suspected?</h2>",
+  "<p><a href='https://www.nextgov.com/cybersecurity/2026/12/cyber-command-other-defense-department-systems-targeted-foreign-hackers-people-familiar-say/417722/' target='_blank' rel='noopener nofollow'>Nextgov/FCW reported</a> that Chinese government-linked hackers are suspected, according to one of two people it spoke with. Both said the attackers may have used a derivative of Artex, an AI-backed security testing framework that can automate intrusions. A Chinese engineer published the original version over the summer, and it was copied widely before being pulled offline, the outlet said.</p>",
+  "<p>It is not clear what data, if any, was accessed or how far the intrusion went, Nextgov/FCW reported. Cyber Command referred the outlet's questions elsewhere in the Defense Department, which had not responded.</p>",
+  "<h2>What about the software platforms?</h2>",
+  "<p>In a separate incident, the department last Friday ordered several of its software engineering platforms, known as software factories, taken offline, Nextgov/FCW reported. People familiar with the matter told the outlet that a scan found passwords and access keys exposed in code repositories. The affected systems are believed to include the Air Force's Platform One and Cloud One.</p>",
+  "<p>The Pentagon describes the outages differently. An official told <a href='https://www.govinfosecurity.com/pentagon-abruptly-takes-software-factories-offline-a-33662' target='_blank' rel='noopener nofollow'>GovInfoSecurity</a> that the department is carrying out planned upgrades to unclassified networks, with no impact on critical mission capabilities or classified communications. &ldquo;The department and all of our functions remain mission-capable and fully operational,&rdquo; the official said. Former Air Force chief software officer Nicolas Chaillan told the outlet that many users got no warning and that contractors who ship updates through the platforms are affected.</p>",
+  "<h2>What happens next</h2>",
+  "<p>The accounts rely on unnamed sources, and the Defense Department has not confirmed a breach. Nextgov/FCW said it is unclear whether the incidents are directly connected. Other agencies have reported intrusions in recent weeks, including the CIA, the Treasury Department and the FBI, the outlet said. We will update this story if the department releases findings.</p>"
+ ],
+ "sources": [
+  {"publisher": "NBC News", "title": "New cyber incidents targeted Defense Department systems, sources say", "date": "December 10, 2026", "url": "https://www.nbcnews.com/politics/national-security/new-cyber-incidents-targeted-defense-department-systems-sources-say-rcna613881"},
+  {"publisher": "Nextgov/FCW", "title": "Cyber Command, other Defense Department systems targeted by foreign hackers, people familiar say", "date": "December 10, 2026", "url": "https://www.nextgov.com/cybersecurity/2026/12/cyber-command-other-defense-department-systems-targeted-foreign-hackers-people-familiar-say/417722/"},
+  {"publisher": "GovInfoSecurity", "title": "Pentagon Abruptly Takes Software Factories Offline", "date": "December 9, 2026", "url": "https://www.govinfosecurity.com/pentagon-abruptly-takes-software-factories-offline-a-33662"}
+ ]
+}

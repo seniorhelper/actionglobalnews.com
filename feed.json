@@ -6,6 +6,54 @@
  "language": "en-US",
  "items": [
   {
+   "id": "https://actionglobalnews.com/articles/fed-raises-rates-december-2026-4-to-4-25-percent-unanimous/",
+   "url": "https://actionglobalnews.com/articles/fed-raises-rates-december-2026-4-to-4-25-percent-unanimous/",
+   "title": "The Federal Reserve raises its benchmark rate a quarter point to 4% to 4.25% and signals more increases in 2027",
+   "summary": "The Fed's last meeting of 2026 ended with a unanimous quarter-point increase and a statement saying inflation remains elevated. Officials' new projections put the policy rate higher at the end of 2027 than they did in September.",
+   "date_published": "2026-12-11T09:15:00-07:00",
+   "date_modified": "2026-12-11T09:15:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Business"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/gadi-eisenkot-sworn-in-israel-prime-minister-netanyahu-ousted/",
+   "url": "https://actionglobalnews.com/articles/gadi-eisenkot-sworn-in-israel-prime-minister-netanyahu-ousted/",
+   "title": "Gadi Eisenkot is sworn in as Israel's prime minister after the Knesset approves his minority government 58-50",
+   "summary": "The former military chief took office Thursday night at the head of a coalition that does not hold a majority in parliament. Benjamin Netanyahu, now opposition leader, pledged to bring the new government down.",
+   "date_published": "2026-12-11T09:14:00-07:00",
+   "date_modified": "2026-12-11T09:14:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "World"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/us-cyber-command-hacked-foreign-adversary-pentagon-software-factories-offline/",
+   "url": "https://actionglobalnews.com/articles/us-cyber-command-hacked-foreign-adversary-pentagon-software-factories-offline/",
+   "title": "US Cyber Command was hacked by a foreign adversary, reports say, as the Pentagon keeps software platforms offline",
+   "summary": "Two people familiar with the incident described the breach to NBC News. Nextgov/FCW reported that an AI hacking tool may have been involved and that the Defense Department took several software development platforms offline last week.",
+   "date_published": "2026-12-11T09:13:00-07:00",
+   "date_modified": "2026-12-11T09:13:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Technology"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/colorado-medicaid-commission-60-recommendations-final-report/",
+   "url": "https://actionglobalnews.com/articles/colorado-medicaid-commission-60-recommendations-final-report/",
+   "title": "Colorado's Medicaid commission adopts 60 recommendations to slow spending that has doubled in five years",
+   "summary": "The bipartisan panel spent six months on a program that now takes about a third of the state's General Fund. Many of its proposals are expected to become bills when the legislature returns in January.",
+   "date_published": "2026-12-11T09:12:00-07:00",
+   "date_modified": "2026-12-11T09:12:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Colorado"
+   ]
+  },
+  {
    "id": "https://actionglobalnews.com/articles/usaid-freeze-zambia-hiv-deaths-rose-26-percent-nber-study/",
    "url": "https://actionglobalnews.com/articles/usaid-freeze-zambia-hiv-deaths-rose-26-percent-nber-study/",
    "title": "Deaths among people on HIV treatment rose 26% in USAID-supported parts of Zambia after the 2025 aid freeze, a study finds",
@@ -432,54 +480,6 @@
    "summary": "Libyan officials say two drones hit the ship and left it severely damaged. Russian officials had not commented, and eastern Libya's government has asked the United Nations to investigate.",
    "date_published": "2026-11-23T08:14:00-07:00",
    "date_modified": "2026-11-23T08:14:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "World"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/cop31-antalya-ends-without-agreement-fossil-fuels/",
-   "url": "https://actionglobalnews.com/articles/cop31-antalya-ends-without-agreement-fossil-fuels/",
-   "title": "The COP31 climate summit in Turkey ended without a final agreement after the European Union rejected a text that left out fossil fuels",
-   "summary": "The talks ran two days over and became the longest U.N. climate conference on record. Pledges on electrification and adaptation funding fell with the main decision.",
-   "date_published": "2026-11-23T08:13:00-07:00",
-   "date_modified": "2026-11-23T08:13:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "World"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/nvidia-board-reinstates-jensen-huang-ceo/",
-   "url": "https://actionglobalnews.com/articles/nvidia-board-reinstates-jensen-huang-ceo/",
-   "title": "Nvidia's board has voted unanimously to bring Jensen Huang back as chief executive, less than two weeks after he resigned",
-   "summary": "The board reversed course days after saying it did not intend to reinstate him. President Trump endorsed the decision, and Huang is expected to testify before Congress next week.",
-   "date_published": "2026-11-23T08:12:00-07:00",
-   "date_modified": "2026-11-23T08:12:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Technology"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/voyager-1-reaches-one-light-day-from-earth/",
-   "url": "https://actionglobalnews.com/articles/voyager-1-reaches-one-light-day-from-earth/",
-   "title": "NASA's Voyager 1 became the first spacecraft to reach one light-day from Earth, even as engineers chase a data outage",
-   "summary": "NASA says Voyager 1 crossed the one-light-day mark on Nov. 18, 2026, after more than 49 years in flight. The celebration comes with a problem: the probe stopped sending science and engineering data on Nov. 14.",
-   "date_published": "2026-11-19T12:24:00-07:00",
-   "date_modified": "2026-11-19T12:24:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Science"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/icj-finds-myanmar-committed-genocide-rohingya/",
-   "url": "https://actionglobalnews.com/articles/icj-finds-myanmar-committed-genocide-rohingya/",
-   "title": "The International Court of Justice ruled that Myanmar committed genocide against the Rohingya, the first time it has found a state responsible",
-   "summary": "In a divided judgment read in The Hague on Thursday, the UN's top court held Myanmar responsible for genocide during the 2017 military campaign in Rakhine state. The ruling is binding, but the court has no way to enforce it on its own.",
-   "date_published": "2026-11-19T12:22:00-07:00",
-   "date_modified": "2026-11-19T12:22:00-07:00",
    "image": "https://actionglobalnews.com/images/agn-og.jpg",
    "tags": [
     "World"
