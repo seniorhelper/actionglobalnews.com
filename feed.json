@@ -6,6 +6,42 @@
  "language": "en-US",
  "items": [
   {
+   "id": "https://actionglobalnews.com/articles/denver-sole-finalist-2032-democratic-national-convention/",
+   "url": "https://actionglobalnews.com/articles/denver-sole-finalist-2032-democratic-national-convention/",
+   "title": "Democrats pick Philadelphia for 2028 and name Denver the only finalist to host the 2032 convention",
+   "summary": "Denver lost the 2028 race to Philadelphia but moved to the front of the line for 2032. The party says it will name the 2032 host in the coming months, and Colorado leaders are already celebrating.",
+   "date_published": "2026-12-14T12:07:00-07:00",
+   "date_modified": "2026-12-14T12:07:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Colorado"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/colorado-springs-utilities-solar-net-metering-lawsuit/",
+   "url": "https://actionglobalnews.com/articles/colorado-springs-utilities-solar-net-metering-lawsuit/",
+   "title": "Solar industry group sues Colorado Springs Utilities over higher charges for rooftop solar homes",
+   "summary": "A trade group says new rates for rooftop solar customers break Colorado's rule against charging homes differently by energy source. The city-owned utility says solar owners have been shifting grid costs onto everyone else.",
+   "date_published": "2026-12-14T12:06:00-07:00",
+   "date_modified": "2026-12-14T12:06:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Colorado"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/serbia-baric-prva-iskra-explosives-plant-blast-11-dead/",
+   "url": "https://actionglobalnews.com/articles/serbia-baric-prva-iskra-explosives-plant-blast-11-dead/",
+   "title": "Blasts at a Serbian explosives plant near Belgrade kill at least 11 and send more than 1,700 people for treatment",
+   "summary": "A chain of explosions tore through a defence manufacturing plant in Baric, southwest of Belgrade, before dawn on Saturday. The town was evacuated, Serbia began three days of mourning, and on Monday officials said army specialists found no contamination around the site.",
+   "date_published": "2026-12-14T12:05:00-07:00",
+   "date_modified": "2026-12-14T12:05:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "World"
+   ]
+  },
+  {
    "id": "https://actionglobalnews.com/articles/fed-raises-rates-december-2026-4-to-4-25-percent-unanimous/",
    "url": "https://actionglobalnews.com/articles/fed-raises-rates-december-2026-4-to-4-25-percent-unanimous/",
    "title": "The Federal Reserve raises its benchmark rate a quarter point to 4% to 4.25% and signals more increases in 2027",
@@ -447,42 +483,6 @@
    "image": "https://actionglobalnews.com/images/agn-og.jpg",
    "tags": [
     "Colorado"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/mycolorado-app-offline-cybersecurity-incident-thanksgiving-travel/",
-   "url": "https://actionglobalnews.com/articles/mycolorado-app-offline-cybersecurity-incident-thanksgiving-travel/",
-   "title": "Colorado's myColorado digital ID app is still offline after a cybersecurity incident that may involve the data of up to 150,000 people",
-   "summary": "The state took the app down on November 18 and has not said when it will return. Travelers are being told to carry a physical ID for Thanksgiving flights.",
-   "date_published": "2026-11-24T12:33:00-07:00",
-   "date_modified": "2026-11-24T12:33:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Technology"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/colorado-limits-commercial-gas-lawn-equipment-front-range-ozone/",
-   "url": "https://actionglobalnews.com/articles/colorado-limits-commercial-gas-lawn-equipment-front-range-ozone/",
-   "title": "Colorado regulators voted to limit summer use of gas-powered lawn equipment by Front Range landscaping companies, starting in 2027",
-   "summary": "The rule applies from June 1 to August 31 and tightens through 2032. People who do their own yard work are not covered.",
-   "date_published": "2026-11-23T08:15:00-07:00",
-   "date_modified": "2026-11-23T08:15:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Colorado"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/ukraine-sea-drones-russian-warship-merkury-benghazi-libya/",
-   "url": "https://actionglobalnews.com/articles/ukraine-sea-drones-russian-warship-merkury-benghazi-libya/",
-   "title": "Ukraine says its sea drones sank a Russian navy corvette at a port in Libya, about 1,500 miles from the front line",
-   "summary": "Libyan officials say two drones hit the ship and left it severely damaged. Russian officials had not commented, and eastern Libya's government has asked the United Nations to investigate.",
-   "date_published": "2026-11-23T08:14:00-07:00",
-   "date_modified": "2026-11-23T08:14:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "World"
    ]
   }
  ]

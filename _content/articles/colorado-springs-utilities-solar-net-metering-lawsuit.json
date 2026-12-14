@@ -1,0 +1,35 @@
+{
+ "slug": "colorado-springs-utilities-solar-net-metering-lawsuit",
+ "type": "brief",
+ "section": "Colorado",
+ "kicker": "Colorado · Brief",
+ "published": "2026-12-14T12:06:00-07:00",
+ "title": "Solar group sues Colorado Springs over new net-metering rates",
+ "h1": "Solar industry group sues Colorado Springs Utilities over higher charges for rooftop solar homes",
+ "description": "The Colorado Solar and Storage Association sued Colorado Springs over net-metering rates starting April 1, 2027, that the utility says add about $38 a month.",
+ "standfirst": "A trade group says new rates for rooftop solar customers break Colorado's rule against charging homes differently by energy source. The city-owned utility says solar owners have been shifting grid costs onto everyone else.",
+ "keywords": "Colorado Springs Utilities solar lawsuit, net metering Colorado Springs, Colorado Solar and Storage Association, rooftop solar rates El Paso County, grid access charge, demand charge solar",
+ "takeaways": [
+  "The Colorado Solar and Storage Association filed suit December 1 in El Paso County District Court over new net-metering rates.",
+  "New solar customers from April 1, 2027, choose a grid access charge or a demand charge; the utility estimates either adds about $38 a month at 2027 rates.",
+  "Customers with agreements dated before April 1, 2027, keep current rates until April 1, 2032."
+ ],
+ "body": [
+  "<p>A solar industry group is suing Colorado Springs over new rates for homes with rooftop panels, arguing the city-owned utility is breaking state laws that bar charging electric customers differently based on the energy source they use, <a href='https://coloradosun.com/2026/12/14/colorado-springs-lawsuit-electric-rates-solar-panels/' target='_blank' rel='noopener nofollow'>The Colorado Sun reported</a> on Monday, December 14.</p>",
+  "<p>The Colorado Solar and Storage Association filed the case on December 1 in El Paso County District Court for its members. Plaintiffs include a retiree on a fixed income who added panels in 2023 and Triton Solar &amp; Roofing, a local installer with six employees. Colorado Springs Utilities told the Sun it could not comment on the suit.</p>",
+  "<h2>What did the city approve?</h2>",
+  "<p>City Council, which acts as the utility's board, approved the net-metering changes in September. According to the <a href='https://www.csu.org/solar-energy-program/net-metering-changes' target='_blank' rel='noopener nofollow'>utility's program page</a>, solar customers who sign up on or after April 1, 2027, choose between two options. One is a grid access charge, a fixed daily fee (about $1 a day, per the Sun) paired with time-of-day rates that are highest from 5 to 9 p.m. on weekdays. The other is a demand charge based on the household's highest 15-minute on-peak use in a billing period. The utility estimates either choice raises a typical solar bill by about $38 a month at 2027 rates. Customers with agreements dated before April 1, 2027, move to the new rates on April 1, 2032. The plan also lifts the system size cap from 120% to 200%.</p>",
+  "<h2>Why does the utility want the change?</h2>",
+  "<p>The utility, which serves 260,000 customers including about 11,000 rooftop solar owners, says the current setup lets solar homes skip fixed grid costs that then land on other ratepayers. Officials also say solar owners bank credits from midday sun and spend them against pricier evening power.</p>",
+  "<h2>What do critics say?</h2>",
+  "<p>Homeowners told the city the change breaks the payback math on systems that often cost more than $40,000. The association's CEO, former Colorado House Speaker KC Becker, contrasted the increase with the utility offering low rates to draw data centers. Some installers are urging buyers to sign contracts before the April 1, 2027, cutoff while the case moves through court.</p>"
+ ],
+ "sources": [
+  {"publisher": "The Colorado Sun", "title": "Colorado Springs plans to illegally charge solar homeowners more for electricity, lawsuit alleges", "date": "December 14, 2026", "url": "https://coloradosun.com/2026/12/14/colorado-springs-lawsuit-electric-rates-solar-panels/"},
+  {"publisher": "Colorado Springs Utilities", "title": "Approved changes for solar customers", "date": "accessed December 14, 2026", "url": "https://www.csu.org/solar-energy-program/net-metering-changes"}
+ ],
+ "faq": [
+  {"q": "When do the new Colorado Springs solar rates start?", "a": "For new solar customers, on April 1, 2027. Customers with net-metering agreements dated before then keep current rates until April 1, 2032."},
+  {"q": "How much will the Colorado Springs solar rate change cost?", "a": "Colorado Springs Utilities estimates either new option raises a typical solar customer's bill by about $38 a month at 2027 rates."}
+ ]
+}
