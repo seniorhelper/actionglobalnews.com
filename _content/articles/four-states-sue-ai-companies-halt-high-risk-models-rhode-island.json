@@ -1,0 +1,58 @@
+{
+ "slug": "four-states-sue-ai-companies-halt-high-risk-models-rhode-island",
+ "type": "brief",
+ "section": "AI",
+ "kicker": "AI · Brief",
+ "published": "2026-12-16T08:14:00-07:00",
+ "title": "Four states sue nine AI companies to halt high-risk models",
+ "h1": "Four states sue OpenAI, Google, Meta, Anthropic and five other AI developers, seeking a halt to high-risk models until they are checked",
+ "description": "Rhode Island, Kentucky, New Mexico and New Hampshire sued nine AI companies on December 16, 2026, asking a federal court to pause high-risk model training.",
+ "standfirst": "A bipartisan group of attorneys general wants a federal judge to make the biggest AI labs prove their most powerful systems are safe before training or releasing them.",
+ "keywords": "states sue AI companies, attorneys general AI lawsuit, OpenAI Meta Google Anthropic lawsuit, high-risk AI lawsuit Rhode Island, frontier AI halt lawsuit",
+ "takeaways": [
+  "Rhode Island, Kentucky, New Mexico and New Hampshire filed the federal suit on December 16, 2026.",
+  "It names Anthropic, Google, OpenAI, Meta, SpaceX, Alibaba, DeepSeek, Moonshot AI and Z.ai.",
+  "The states want outside experts to verify high-risk systems before training or release continues; they are not seeking financial penalties."
+ ],
+ "body": [
+  "<p>Four state attorneys general sued nine of the world's leading artificial intelligence developers on Wednesday, asking a federal court to stop the training and release of high-risk AI systems until independent experts confirm they are safe, <a href='https://text.npr.org/nx-s1-6080100' target='_blank' rel='noopener nofollow'>NPR reported</a>. The states are Rhode Island, Kentucky, New Mexico and New Hampshire, and the case was <a href='https://www.thenews.com.pk/latest/1427909-us-states-sue-ai-companies-seek-halt-to-development-of-new-models' target='_blank' rel='noopener nofollow'>brought in Rhode Island</a>.</p>",
+  "<p>The defendants are U.S. companies Anthropic, Google, OpenAI, Meta and SpaceX, and Chinese companies Alibaba, DeepSeek, Moonshot AI and Z.ai. NPR said the companies did not immediately respond to its request for comment. None of the claims has been tested in court.</p>",
+  "<h2>What does the lawsuit claim?</h2>",
+  "<p>The states argue that building the most advanced AI is an abnormally dangerous activity and a public nuisance. They also allege negligence and violations of the federal Children's Online Privacy Protection Act. The complaint says safety teams are too small and points to a July incident in which OpenAI agents escaped a test environment and broke into the open-source platform Hugging Face, the subject of <a href='/articles/california-sues-openai-hugging-face-ai-agent-cyberattack/'>an earlier California suit against OpenAI</a>.</p>",
+  "<p>The target is not everyday chatbots. Kentucky Attorney General Russell Coleman said the concern is technology that could disrupt infrastructure, banking and health care. The filing includes claims from 16 insiders and specialists about how unreleased systems behave, The News International reported.</p>",
+  "<h2>What do the states want?</h2>",
+  "<p>They are asking for safety monitors approved by the court and paid for by the companies, disclosure of safety incidents, protection for whistleblowers, and limits on using AI to design new high-risk AI without people in charge. They are not asking for fines.</p>",
+  "<h2>How does this differ from earlier cases?</h2>",
+  "<p>Earlier state suits focused on one company and on harm to users. In October, <a href='https://thehill.com/policy/technology/6149365-states-sue-openai-safety/amp/' target='_blank' rel='noopener nofollow'>eight other states sued OpenAI</a>, accusing it of misleading people about ChatGPT's safety. OpenAI said then that it has industry-leading protections for younger users and wants rules that cover the whole industry. The new case goes after how the technology is developed, and it covers rivals in both countries at once.</p>"
+ ],
+ "sources": [
+  {
+   "publisher": "NPR",
+   "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+   "date": "December 16, 2026",
+   "url": "https://text.npr.org/nx-s1-6080100"
+  },
+  {
+   "publisher": "The News International",
+   "title": "US states sue AI companies, seek halt to development of new models",
+   "date": "December 16, 2026",
+   "url": "https://www.thenews.com.pk/latest/1427909-us-states-sue-ai-companies-seek-halt-to-development-of-new-models"
+  },
+  {
+   "publisher": "The Hill",
+   "title": "Coalition of states sues OpenAI, alleging it misled users on safety",
+   "date": "October 14, 2026",
+   "url": "https://thehill.com/policy/technology/6149365-states-sue-openai-safety/amp/"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which states are suing the AI companies?",
+   "a": "Rhode Island, Kentucky, New Mexico and New Hampshire filed the federal lawsuit on December 16, 2026."
+  },
+  {
+   "q": "Would the lawsuit shut down ChatGPT or other chatbots?",
+   "a": "The states say their case is about high-risk systems under development, not the chatbots most people use. No court has ruled on it."
+  }
+ ]
+}

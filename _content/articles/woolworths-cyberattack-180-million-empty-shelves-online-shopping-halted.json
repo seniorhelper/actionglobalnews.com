@@ -1,0 +1,57 @@
+{
+ "slug": "woolworths-cyberattack-180-million-empty-shelves-online-shopping-halted",
+ "type": "brief",
+ "section": "Technology",
+ "kicker": "Technology · Brief",
+ "published": "2026-12-16T08:10:00-07:00",
+ "title": "Stolen Woolworths data sat on an open server; cost A$180M",
+ "h1": "Stolen Woolworths data sat on an open web server for days, researcher says, as cyberattack costs reach A$180 million",
+ "description": "A researcher says stolen Woolworths files sat on an open server for days. The December 2026 attacks have cost the Australian grocer A$180 million so far.",
+ "standfirst": "Australia's largest grocery chain is still without online shopping after two cyberattacks. Now a security researcher says files taken from the company were left where anyone could open them.",
+ "keywords": "Woolworths cyberattack, Woolworths data breach 14 million, Woolworths online shopping down, Woolworths A$180 million, Australia supermarket hack, Inghams Woolworths",
+ "takeaways": [
+  "Researcher Volodymyr Diachenko told iTnews the server needed no password and was up for at least three to four days; Woolworths says the claims are unverified.",
+  "Taking ecommerce and store systems offline from December 8 to 13 cost A$180 million (about US$116 million).",
+  "Records of about 14 million Australian customers were exposed, and there was no restart date for online shopping as of Tuesday."
+ ],
+ "body": [
+  "<p>Files stolen from Australian grocer Woolworths sat on a web server that needed no login for at least three to four days this month, security researcher Volodymyr Diachenko <a href='https://www.itnews.com.au/news/stolen-woolworths-data-left-on-open-server-for-days-631157' target='_blank' rel='noopener nofollow'>told iTnews</a> in a report published Wednesday. The chain has no connection to the defunct U.S. Woolworth stores.</p>",
+  "<p>Diachenko said the files went beyond the customer database Woolworths has already disclosed. They included user records from a pet telehealth service, with passwords stored in hashed form, pet insurance claim images and parcel tracking records. File names suggest copying began on December 1, days before the company announced a breach on December 4. Woolworths told iTnews the reports are unverified but part of its investigation, and that it has won an interim court injunction covering the data.</p>",
+  "<h2>How much has the attack cost?</h2>",
+  "<p>Woolworths detected a second attack on December 8 and shut its website, app and several store systems. That cost A$180 million, about US$116 million, from December 8 to 13, with A$140 million of it in the Australian food business, <a href='https://www.itnews.com.au/news/woolworths-takes-initial-180m-hit-from-cyber-attacks-631086' target='_blank' rel='noopener nofollow'>iTnews reported</a>. The company expects further losses until systems return and has notified its insurers.</p>",
+  "<p>Stores are open and take normal payments, but fruit, vegetables, milk and meat are the items most likely to be missing, <a href='https://text.npr.org/nx-s1-6079614' target='_blank' rel='noopener nofollow'>The Associated Press reported via NPR</a>. Woolworths had given no date for restoring online orders as of Tuesday. Chicken producer Inghams withdrew its profit outlook that day, expecting a hit of up to A$20 million, largely from the Woolworths disruption.</p>",
+  "<h2>What data was exposed?</h2>",
+  "<p>The first attack reached records of about 14 million Australian customers, including names, addresses, contact details and dates of birth, the AP said. Australian outlets have reported that millions of those records were listed for sale on the dark web. Customer data in New Zealand was not exposed, though online shopping is down there too.</p>",
+  "<p>Woolworths is one of several Australian organizations to report breaches this month. The national postal service, hardware chain Bunnings and fertility clinic group Monash IVF have also issued warnings, according to the AP.</p>"
+ ],
+ "sources": [
+  {
+   "publisher": "iTnews",
+   "title": "Stolen Woolworths data left on open server for days",
+   "date": "December 16, 2026",
+   "url": "https://www.itnews.com.au/news/stolen-woolworths-data-left-on-open-server-for-days-631157"
+  },
+  {
+   "publisher": "NPR (The Associated Press)",
+   "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+   "date": "December 15, 2026",
+   "url": "https://text.npr.org/nx-s1-6079614"
+  },
+  {
+   "publisher": "iTnews",
+   "title": "Woolworths takes initial $180m hit from cyber attacks",
+   "date": "December 14, 2026",
+   "url": "https://www.itnews.com.au/news/woolworths-takes-initial-180m-hit-from-cyber-attacks-631086"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is Woolworths online shopping working?",
+   "a": "Not as of December 15, 2026. Woolworths has not given a date for restoring online orders in Australia or New Zealand."
+  },
+  {
+   "q": "What customer data was exposed in the Woolworths breach?",
+   "a": "Records for about 14 million Australian customers, including names, addresses, contact details and dates of birth, according to the AP."
+  }
+ ]
+}
