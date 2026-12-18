@@ -1,0 +1,53 @@
+{
+ "slug": "colorado-data-center-tax-incentives-bill-framework-2027-session",
+ "type": "brief",
+ "section": "Colorado",
+ "kicker": "Colorado · Brief",
+ "published": "2026-12-18T14:37:15-07:00",
+ "title": "Colorado data center bill would tie tax breaks to standards",
+ "h1": "Colorado lawmakers outline a 2027 bill that would make data centers earn their tax breaks",
+ "description": "A 2027 Colorado bill framework would give data centers a 10% sales and use tax break for meeting baseline standards, with more for clean power and jobs.",
+ "standfirst": "Backers say developers would have to meet energy and water standards before getting any help from the state. Critics, including the sponsor of a rival bill, doubt the state should subsidize the projects at all.",
+ "keywords": "Colorado data center bill 2027, data center tax incentives Colorado, Monica Duran data center, Cathy Kipp data center, Phil Weiser data centers",
+ "takeaways": [
+  "The framework starts with a 10% sales and use tax break for projects that meet baseline standards.",
+  "Sen.-elect Monica Duran and Sen. Kyle Mullica plan to carry the bill; Sen. Cathy Kipp is working on a rival measure.",
+  "The legislative session begins January 11, 2027."
+ ],
+ "body": [
+  "<p>Two Colorado Democrats plan to bring a bill next year that would offer data centers tax breaks in stages, with larger savings for projects that do more for the state and their host communities. Sen.-elect Monica Duran of Wheat Ridge and Sen. Kyle Mullica of Adams County intend to carry it, <a href='https://www.yahoo.com/news/politics/articles/colorado-lawmakers-lay-plan-data-110006160.html' target='_blank' rel='noopener nofollow'>Colorado Newsline reported Friday</a>. Backers described the plan in a webinar on Monday.</p>",
+  "<h2>How would the tax breaks work?</h2>",
+  "<p>A developer would first have to meet minimum standards on matters such as clean energy and water use. That would earn a 10% break on sales and use taxes. <a href='https://coloradosun.com/2026/12/16/colorado-data-centers-incentives-legislature/' target='_blank' rel='noopener nofollow'>The Colorado Sun</a> listed further tiers described by supporters:</p>",
+  "<ul><li>30% for building in an economic opportunity zone or an area losing fossil fuel jobs.</li><li>30% for helping create clean power that serves the wider grid.</li><li>15% for investing in local job training or affordable housing.</li></ul>",
+  "<p>Additional savings would be tied to using less water and to choosing batteries over diesel or gas generators for backup. A new committee that includes legislators would review applications. Projects above 50 megawatts would be treated differently from smaller ones.</p>",
+  "<h2>Who is against it?</h2>",
+  "<p>Sen. Cathy Kipp, a Fort Collins Democrat, is preparing her own bill centered on limits. She told Newsline that subsidizing data centers is generally \"a poor idea\" and that baseline rules are needed. Newsline also cited Magellan Strategies polling in which more than half of Coloradans wanted data center projects banned in their community.</p>",
+  "<p>Both approaches failed in the 2026 session. Some local governments have since acted alone, including Aurora, where <a href='/articles/aurora-data-center-moratorium-vantage-drops-trident-site/'>a moratorium was the subject of an earlier brief</a>.</p>",
+  "<h2>What happens next</h2>",
+  "<p>The session opens January 11. Gov.-elect Phil Weiser told the Sun he is working with both camps and wants to end up with a single bill. He has not ruled out incentives, and wants communities to decide on projects and household electric rates to be protected. The details could change before a bill is introduced.</p>"
+ ],
+ "sources": [
+  {
+   "publisher": "Colorado Newsline via Yahoo News",
+   "title": "Colorado lawmakers lay out plan for data center tax incentives",
+   "date": "December 18, 2026",
+   "url": "https://www.yahoo.com/news/politics/articles/colorado-lawmakers-lay-plan-data-110006160.html"
+  },
+  {
+   "publisher": "The Colorado Sun",
+   "title": "Colorado lawmakers are poised to once again debate state subsidies for data centers",
+   "date": "December 16, 2026",
+   "url": "https://coloradosun.com/2026/12/16/colorado-data-centers-incentives-legislature/"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does Colorado have a new data center tax break?",
+   "a": "No. Lawmakers have described a framework for a bill they plan to bring in the 2027 session. Nothing has passed."
+  },
+  {
+   "q": "When does the 2027 Colorado legislative session start?",
+   "a": "It begins January 11, 2027."
+  }
+ ]
+}

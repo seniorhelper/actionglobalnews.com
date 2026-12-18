@@ -6,6 +6,54 @@
  "language": "en-US",
  "items": [
   {
+   "id": "https://actionglobalnews.com/articles/eu-fines-tiktok-1-91-billion-euros-addictive-design-dsa/",
+   "url": "https://actionglobalnews.com/articles/eu-fines-tiktok-1-91-billion-euros-addictive-design-dsa/",
+   "title": "The European Union fines TikTok €1.91 billion over addictive design and orders it to change the app",
+   "summary": "Regulators in Brussels say TikTok did too little to assess or reduce the harm its endless feed can do, especially to minors. The company rejects the finding and plans to fight it in court.",
+   "date_published": "2026-12-18T14:37:18-07:00",
+   "date_modified": "2026-12-18T14:37:18-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Technology"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/congress-overrides-trump-veto-epstein-files-transparency-act-ii/",
+   "url": "https://actionglobalnews.com/articles/congress-overrides-trump-veto-epstein-files-transparency-act-ii/",
+   "title": "Congress overrides President Trump's veto and makes a second Epstein files bill law",
+   "summary": "The new law lets survivors, state officials and members of Congress take the Justice Department to court over Jeffrey Epstein records. Survivors filed two lawsuits within hours.",
+   "date_published": "2026-12-18T14:37:17-07:00",
+   "date_modified": "2026-12-18T14:37:17-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "World"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/bank-of-japan-raises-rates-1-5-percent-december-2026/",
+   "url": "https://actionglobalnews.com/articles/bank-of-japan-raises-rates-1-5-percent-december-2026/",
+   "title": "The Bank of Japan raises its key interest rate to 1.5%, the highest since 1995, and says more increases will follow",
+   "summary": "Japan's central bank moved again as inflation spreads from businesses to shoppers. Two board members wanted to wait and see what earlier increases have done.",
+   "date_published": "2026-12-18T14:37:16-07:00",
+   "date_modified": "2026-12-18T14:37:16-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Business"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/colorado-data-center-tax-incentives-bill-framework-2027-session/",
+   "url": "https://actionglobalnews.com/articles/colorado-data-center-tax-incentives-bill-framework-2027-session/",
+   "title": "Colorado lawmakers outline a 2027 bill that would make data centers earn their tax breaks",
+   "summary": "Backers say developers would have to meet energy and water standards before getting any help from the state. Critics, including the sponsor of a rival bill, doubt the state should subsidize the projects at all.",
+   "date_published": "2026-12-18T14:37:15-07:00",
+   "date_modified": "2026-12-18T14:37:15-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Colorado"
+   ]
+  },
+  {
    "id": "https://actionglobalnews.com/articles/four-states-sue-ai-companies-halt-high-risk-models-rhode-island/",
    "url": "https://actionglobalnews.com/articles/four-states-sue-ai-companies-halt-high-risk-models-rhode-island/",
    "title": "Four states sue OpenAI, Google, Meta, Anthropic and five other AI developers, seeking a halt to high-risk models until they are checked",
@@ -435,54 +483,6 @@
    "image": "https://actionglobalnews.com/images/agn-og.jpg",
    "tags": [
     "Business"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/congo-ebola-outbreak-tops-12000-cases-fighting-ituri-responders-evacuated/",
-   "url": "https://actionglobalnews.com/articles/congo-ebola-outbreak-tops-12000-cases-fighting-ituri-responders-evacuated/",
-   "title": "Congo's Ebola outbreak passes 12,000 confirmed cases as fighting near Bunia disrupts the response",
-   "summary": "Nearly half of the people confirmed to have the Bundibugyo virus have died. Clashes between the army and rebels have kept health teams from reaching some communities.",
-   "date_published": "2026-11-27T11:08:00-07:00",
-   "date_modified": "2026-11-27T11:08:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Health"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/fcc-authorizes-spacex-1-million-satellites-starmind-orbital-data-centers/",
-   "url": "https://actionglobalnews.com/articles/fcc-authorizes-spacex-1-million-satellites-starmind-orbital-data-centers/",
-   "title": "FCC authorizes SpaceX to deploy up to 1 million 'Starmind' satellites as data centers in orbit",
-   "summary": "The agency called it the first U.S. authorization for a data center constellation in space. Astronomers and rival satellite companies had asked the FCC to say no, and some scientists doubt the plan can work.",
-   "date_published": "2026-11-27T11:05:00-07:00",
-   "date_modified": "2026-11-27T11:05:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Technology"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/us-investigates-iran-links-50-hacked-commercial-ships-fortinet/",
-   "url": "https://actionglobalnews.com/articles/us-investigates-iran-links-50-hacked-commercial-ships-fortinet/",
-   "title": "US officials are investigating possible Iranian links to cyberattacks on as many as 50 commercial ships",
-   "summary": "Hackers are believed to have entered ship networks through a known flaw in common firewall gear. Officials say there are no reports of physical harm so far, but warn the same weakness could reach steering and engine systems.",
-   "date_published": "2026-11-25T14:24:00-07:00",
-   "date_modified": "2026-11-25T14:24:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Technology"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/aurora-data-center-moratorium-vantage-drops-trident-site/",
-   "url": "https://actionglobalnews.com/articles/aurora-data-center-moratorium-vantage-drops-trident-site/",
-   "title": "Aurora pauses new data centers in most of the city as Vantage drops its Trident site near E-470",
-   "summary": "The pause covers the developed part of Aurora while the city writes new rules. The same night, the developer of the state's biggest announced data center said it would leave its site near Green Valley Ranch.",
-   "date_published": "2026-11-25T14:22:00-07:00",
-   "date_modified": "2026-11-25T14:22:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Colorado"
    ]
   }
  ]
