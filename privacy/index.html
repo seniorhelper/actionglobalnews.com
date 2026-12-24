@@ -40,6 +40,9 @@
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-HWK0S9KPBE');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
 <script src="/lead-send.js" defer></script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<script src="/install.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -99,9 +102,7 @@
       <h2>What we collect directly</h2>
       <p>Nothing, in the ordinary course of reading. This is a static site. There is no login, no
       account, no reader profile and no server-side store of who visited what.</p>
-      <p>If you use a form on this site &mdash; news tips, advertising, newsletter, contact &mdash;
-      what you enter is delivered to our inbox by FormSubmit, as described under Forms below. If
-      that service cannot be reached, the form instead opens your own email application, and
+      <p>If you use a form on this site &mdash; news tips, advertising, newsletter, contact &mdash; what you enter goes to our own lead server, not to a third-party form service. If it cannot be reached, the form instead opens your own email application, and
       nothing is sent until you press send.</p>
 
       <h2>What your browser stores</h2>
@@ -120,7 +121,7 @@
           <tr><td>Google Fonts</td><td>Typefaces</td><td>Every page</td></tr>
           <tr><td>Google Analytics (GA4)</td><td>Anonymous traffic statistics: pages viewed, approximate location, device type, and clicks on phone numbers</td><td>Every page</td></tr>
           <tr><td>Google AdSense</td><td>Advertising, including cookies used to serve and measure ads</td><td>Every page</td></tr>
-          <tr><td>FormSubmit</td><td>Delivering form messages to our inbox</td><td>Only when you send a form</td></tr>
+          <tr><td>Our own lead server</td><td>Delivering form messages to our inbox</td><td>Only when you send a form</td></tr>
           <tr><td>Image hosts</td><td>Photography</td><td>Pages carrying photographs</td></tr>
         </tbody>
       </table>
@@ -157,14 +158,14 @@
 <p>Action Global News uses Google AdSense to show advertising. Google and its partners use cookies and similar technologies to serve ads based on a visitor&rsquo;s prior visits to this and other websites. You can opt out of personalized advertising from Google at <a href="https://adssettings.google.com/" target="_blank" rel="noopener">Google Ad Settings</a>, and learn more about how Google uses data at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites that use its services</a>. You can also opt out of some third-party vendors&rsquo; use of cookies for personalized advertising at <a href="https://www.aboutads.info/" target="_blank" rel="noopener">aboutads.info</a>.</p>
 <p>Visitors in the European Economic Area, the United Kingdom and Switzerland are shown a consent message before personalized ads or non-essential cookies are used.</p>
 <h2>Forms</h2>
-<p>Contact, tip and advertising forms are delivered to our inbox through FormSubmit, a form-delivery service. We use what you send only to reply to you, and we do not sell or rent it.</p>
+<p>Form messages go straight to our own lead server, not to a third-party form service. We use what you send only to reply to you, and we do not sell or rent it.</p>
 <h2>Embedded content</h2>
 <p>We do not embed third-party video players, market-data widgets or news feeds. Charts and tables in our articles are built by us from the cited source data.</p></div>
     <aside class="rail">
       <div class="rail-sec">
         <h4>The short version</h4>
         <div class="rail-item"><span class="n">&mdash;</span><div><h5>No accounts, no reader database</h5></div></div>
-        <div class="rail-item"><span class="n">&mdash;</span><div><h5>Forms delivered by email through FormSubmit</h5></div></div>
+        <div class="rail-item"><span class="n">&mdash;</span><div><h5>Forms delivered to our own lead server</h5></div></div>
         <div class="rail-item"><span class="n">&mdash;</span><div><h5>Local storage used only for small display settings</h5></div></div>
         <div class="rail-item"><span class="n">&mdash;</span><div><h5>Google ad and analytics cookies, with opt-out links</h5></div></div>
         <div class="rail-item"><span class="n">&mdash;</span><div><h5>Third-party requests listed in full</h5></div></div>

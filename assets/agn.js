@@ -285,7 +285,7 @@
     });
   }
 
-  /* ---------- 9. Forms: FormSubmit with a mail-client fallback ---------- */
+  /* ---------- 9. Forms: our lead server with a mail-client fallback ---------- */
   function initForms() {
     $$('form[data-form]').forEach(function (f) {
       f._t = Date.now();
@@ -307,7 +307,7 @@
         });
         data._subject = subj; data._template = 'table'; data._captcha = 'false'; data._blacklist = 'casino,crypto,viagra,loan offer,seo services cheap,backlinks,porn'; data._page = location.href;
         if (btn) { btn.disabled = true; btn.dataset.t = btn.textContent; btn.textContent = 'Sending\u2026'; }
-        fetch('https://formsubmit.co/ajax/' + to, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data) })
+        fetch('https://clients.eyetoad.com/lead/send.php', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data) })
           .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
           .then(function () { if (ok) ok.style.display = 'block'; if (bad) bad.style.display = 'none'; f.reset(); })
           .catch(function () {
