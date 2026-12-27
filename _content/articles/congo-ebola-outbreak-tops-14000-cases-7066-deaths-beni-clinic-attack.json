@@ -1,0 +1,53 @@
+{
+ "slug": "congo-ebola-outbreak-tops-14000-cases-7066-deaths-beni-clinic-attack",
+ "type": "brief",
+ "section": "Health",
+ "kicker": "Health · Brief",
+ "published": "2026-12-27T13:14:00-07:00",
+ "title": "Congo Ebola outbreak tops 14,000 cases and 7,000 deaths",
+ "h1": "Congo's Ebola outbreak passes 14,000 confirmed cases as attacks on clinics slow the response",
+ "description": "Congo's Health Ministry reported 14,001 confirmed Ebola cases and 7,066 deaths on December 27, 2026, as attacks on health facilities continue in the east.",
+ "standfirst": "The count has grown by about 2,000 cases in a month. Violence against health workers and gaps in contact tracing are making the Bundibugyo virus outbreak harder to stop.",
+ "keywords": "Congo Ebola outbreak, Bundibugyo virus, Ebola 14,000 cases, Ituri, North Kivu, Beni clinic attack, WHO Disease Outbreak News",
+ "takeaways": [
+  "Congo's Health Ministry counted 14,001 confirmed cases and 7,066 deaths as of Sunday, December 27, 2026.",
+  "Ituri has more than 8,800 cases; North Kivu has almost 4,400 and a 57% fatality rate.",
+  "More than 130 attacks on health facilities have been reported since the outbreak was declared in May."
+ ],
+ "body": [
+  "<p>Congo's Health Ministry said on Sunday, December 27, that 14,001 confirmed Ebola cases have been recorded since the outbreak was declared in May, including 7,066 deaths. Eight of the country's 26 provinces are affected, <a href='https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says' target='_blank' rel='noopener nofollow'>the Associated Press reported</a>.</p>",
+  "<p>The outbreak is caused by the rare Bundibugyo virus. There is no approved vaccine or specific treatment for it, though trials are under way. The count <a href='/articles/congo-ebola-outbreak-tops-12000-cases-fighting-ituri-responders-evacuated/'>passed 12,000 on November 26</a>.</p>",
+  "<h2>Where is the outbreak worst?</h2>",
+  "<p>The northeastern province of Ituri remains the center, with more than 8,800 confirmed cases and a 48% fatality rate, according to the AP. North Kivu has almost 4,400 cases and a 57% fatality rate, above the national average of 50%.</p>",
+  "<p>The newer spread is in North Kivu. The World Health Organization's <a href='https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636' target='_blank' rel='noopener nofollow'>most recent full report</a>, dated December 18, counted 13,392 confirmed cases and 6,710 deaths as of December 15 across 69 health zones. In the 21 days before that date, North Kivu reported 801 cases, or 58.4% of all new cases, compared with 507 in Ituri.</p>",
+  "<h2>Why is it so hard to contain?</h2>",
+  "<p>Government forces are fighting rebel groups in the east, and health workers have come under attack. More than 130 attacks on health facilities have been reported since May, the AP said. Congo's state news agency reported on Saturday that seven young people were arrested for trying to burn the Sainte Joséphine Batika medical center in Beni and destroying equipment. A nurse there told the AP that attackers poured gasoline on her before she ran outside.</p>",
+  "<p>Contact tracing is also falling short. WHO said teams reached 74.4% of contacts as of December 15, below its 95% threshold. North Kivu had the lowest rate, 66.0%, amid a strike by response workers in several health zones.</p>",
+  "<h2>What happens next</h2>",
+  "<p>This is the second-deadliest Ebola outbreak on record. The deadliest, in West Africa from 2014 to 2016, killed more than 11,000 people out of more than 28,000 cases. WHO said Nigeria declared its imported outbreak over on December 7. Kenya was due to be declared free of Ebola on December 23 if no new case appeared; the reports we read today did not say whether that happened. WHO publishes updates in its Disease Outbreak News.</p>"
+ ],
+ "sources": [
+  {
+   "publisher": "NPR (The Associated Press)",
+   "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+   "date": "December 27, 2026",
+   "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+  },
+  {
+   "publisher": "World Health Organization",
+   "title": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo",
+   "date": "December 18, 2026",
+   "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How many Ebola cases has Congo confirmed?",
+   "a": "Congo's Health Ministry reported 14,001 confirmed cases, including 7,066 deaths, as of December 27, 2026."
+  },
+  {
+   "q": "Is there a vaccine for the Bundibugyo virus?",
+   "a": "No vaccine or specific treatment is approved for Bundibugyo virus disease. Trials are under way, the Associated Press reported."
+  }
+ ]
+}

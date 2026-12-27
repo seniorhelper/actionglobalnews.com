@@ -6,6 +6,54 @@
  "language": "en-US",
  "items": [
   {
+   "id": "https://actionglobalnews.com/articles/colorado-job-postings-growth-35th-third-quarter-2026-chamber-report/",
+   "url": "https://actionglobalnews.com/articles/colorado-job-postings-growth-35th-third-quarter-2026-chamber-report/",
+   "title": "Colorado's job postings are growing more slowly than the nation's, and restaurants and retail are lagging",
+   "summary": "The state ranked 35th for quarterly growth in job openings, down from fifth at the start of the year. Tech and engineering openings rose while server and cook postings fell.",
+   "date_published": "2026-12-27T13:20:00-07:00",
+   "date_modified": "2026-12-27T13:20:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Colorado"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/noreaster-mid-atlantic-new-england-post-christmas-travel-december-28/",
+   "url": "https://actionglobalnews.com/articles/noreaster-mid-atlantic-new-england-post-christmas-travel-december-28/",
+   "title": "A strong nor'easter is forecast to hit the East Coast as millions travel home after Christmas",
+   "summary": "The storm arrives on some of the busiest travel days of the holiday period, days after an earlier system delayed thousands of flights.",
+   "date_published": "2026-12-27T13:18:00-07:00",
+   "date_modified": "2026-12-27T13:18:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Travel"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/israel-strike-kills-hezbollah-chief-of-staff-abu-issa-near-beirut/",
+   "url": "https://actionglobalnews.com/articles/israel-strike-kills-hezbollah-chief-of-staff-abu-issa-near-beirut/",
+   "title": "An Israeli strike near Beirut kills Hezbollah's chief of staff, the first such attack under Eisenkot",
+   "summary": "The attack was the closest to the Lebanese capital in several months. It lands in the middle of a standoff between Hezbollah and the Lebanese government over the group's weapons.",
+   "date_published": "2026-12-27T13:16:00-07:00",
+   "date_modified": "2026-12-27T13:16:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "World"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/congo-ebola-outbreak-tops-14000-cases-7066-deaths-beni-clinic-attack/",
+   "url": "https://actionglobalnews.com/articles/congo-ebola-outbreak-tops-14000-cases-7066-deaths-beni-clinic-attack/",
+   "title": "Congo's Ebola outbreak passes 14,000 confirmed cases as attacks on clinics slow the response",
+   "summary": "The count has grown by about 2,000 cases in a month. Violence against health workers and gaps in contact tracing are making the Bundibugyo virus outbreak harder to stop.",
+   "date_published": "2026-12-27T13:14:00-07:00",
+   "date_modified": "2026-12-27T13:14:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Health"
+   ]
+  },
+  {
    "id": "https://actionglobalnews.com/articles/ukraine-russia-christmas-ceasefire-first-of-three-holiday-truces/",
    "url": "https://actionglobalnews.com/articles/ukraine-russia-christmas-ceasefire-first-of-three-holiday-truces/",
    "title": "Ukraine and Russia accuse each other of violations as the first of three holiday ceasefires takes hold",
@@ -435,54 +483,6 @@
    "image": "https://actionglobalnews.com/images/agn-og.jpg",
    "tags": [
     "World"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/larry-liston-resigns-colorado-senate-three-vacancies/",
-   "url": "https://actionglobalnews.com/articles/larry-liston-resigns-colorado-senate-three-vacancies/",
-   "title": "Colorado Springs Republican Larry Liston will resign from the state Senate on Jan. 7, the third upcoming vacancy",
-   "summary": "Liston, who has served nearly two decades in the Colorado General Assembly, announced he will leave his Senate District 10 seat next month. Vacancy committees will also fill two other Senate seats early next year.",
-   "date_published": "2026-12-05T12:58:00-07:00",
-   "date_modified": "2026-12-05T12:58:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Colorado"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/november-2026-jobs-report-payrolls-fall-6000-unemployment-4-percent/",
-   "url": "https://actionglobalnews.com/articles/november-2026-jobs-report-payrolls-fall-6000-unemployment-4-percent/",
-   "title": "U.S. employers cut 6,000 jobs in November as the unemployment rate slipped to 4.0%",
-   "summary": "The Labor Department's November report showed hiring stalled across every major industry, far short of forecasts. The jobless rate fell, but partly because people left the labor force, and the report lands days before the Federal Reserve's December 9 decision.",
-   "date_published": "2026-12-05T12:55:00-07:00",
-   "date_modified": "2026-12-05T12:55:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Business"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/brookings-us-population-may-shrink-2026-net-migration-negative/",
-   "url": "https://actionglobalnews.com/articles/brookings-us-population-may-shrink-2026-net-migration-negative/",
-   "title": "The U.S. population may shrink in 2026 as more people leave than arrive, a Brookings analysis finds",
-   "summary": "Economists at the Brookings Institution estimate net migration turned negative in 2025 and will fall further this year. They say the shift lowers the job growth needed to hold unemployment steady and trims GDP growth.",
-   "date_published": "2026-12-03T12:58:00-07:00",
-   "date_modified": "2026-12-03T12:58:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Business"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/nvidia-jensen-huang-senate-testimony-chips-smuggled-china/",
-   "url": "https://actionglobalnews.com/articles/nvidia-jensen-huang-senate-testimony-chips-smuggled-china/",
-   "title": "Nvidia CEO Jensen Huang tells senators he believes the company's chips are being smuggled into China",
-   "summary": "In about three hours of testimony, Huang acknowledged chip smuggling publicly for the first time while saying Nvidia follows export rules. Senators from both parties questioned his judgment and called for subpoenas of Nvidia's board and the commerce secretary.",
-   "date_published": "2026-12-03T12:56:00-07:00",
-   "date_modified": "2026-12-03T12:56:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Technology"
    ]
   }
  ]
