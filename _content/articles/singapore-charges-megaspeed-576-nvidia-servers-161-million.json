@@ -1,0 +1,51 @@
+{
+ "slug": "singapore-charges-megaspeed-576-nvidia-servers-161-million",
+ "type": "brief",
+ "section": "Technology",
+ "kicker": "Technology · Brief",
+ "published": "2026-12-28T09:09:00-07:00",
+ "title": "Singapore charges Megaspeed over 576 Nvidia chip servers",
+ "h1": "Singapore charges cloud firm Megaspeed over the transfer of 576 servers with Nvidia chips",
+ "description": "Singapore police charged Megaspeed International on December 28, 2026 over 576 Nvidia-chip servers valued at about $161.84 million. Court resumes Feb. 22.",
+ "standfirst": "Megaspeed is the seventh company charged in Singapore's server fraud investigation. The case is separate from a U.S. probe into whether Nvidia chips were routed to China.",
+ "keywords": "Megaspeed charged Singapore, Nvidia servers Singapore, Megaspeed International, Aperia International, Superphi, Nvidia chips China, AI chip export controls",
+ "takeaways": [
+  "Megaspeed International faces two charges in Singapore, filed December 28, 2026, over 576 servers valued at about $161.84 million.",
+  "Police say five individuals and seven companies have now been charged in the investigation.",
+  "The case was adjourned to February 22; Megaspeed has not been charged in the related U.S. case."
+ ],
+ "body": [
+  "<p>Singapore charged the cloud-computing company Megaspeed International in court on Monday, December 28, over the transfer of hundreds of servers containing Nvidia artificial intelligence chips, the <a href='https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct' target='_blank' rel='noopener nofollow'>Singapore Police Force said</a>.</p>",
+  "<h2>What is Megaspeed accused of?</h2>",
+  "<p>The company faces two charges under Singapore's law on confiscating the benefits of serious crimes, read with the Penal Code. Police allege Megaspeed conspired with another company, Aperia International, to illegally transfer 576 servers containing Nvidia chips, valued at about $161.84 million, to a third Singapore company, Superphi.</p>",
+  "<p>Aperia and a related company were charged earlier in 2026 with fraud by false representation over declarations made when the servers were bought. Superphi was charged on November 13 over its acquisition of servers from Aperia between May and July 2024.</p>",
+  "<p>Megaspeed is the seventh company charged. In all, five individuals and seven companies have been charged, and police said the investigation is continuing. They described the cases as complex and transnational, involving people and companies in several jurisdictions.</p>",
+  "<h2>How does this connect to the U.S. investigation?</h2>",
+  "<p>The Singapore charges do not involve violations of U.S. export controls, the Associated Press reported in a story <a href='https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips' target='_blank' rel='noopener nofollow'>carried by NPR</a>. Megaspeed has separately been named in a U.S. criminal investigation into whether export restrictions were evaded to send large quantities of Nvidia chips to Chinese companies.</p>",
+  "<p>Earlier in December, U.S. prosecutors accused Chinese businessperson Shuwei Shao and two others of conspiring to divert Nvidia-powered servers to China, alleging Shao financed purchases for Megaspeed and its customers, the AP reported. Megaspeed has not been charged in that case.</p>",
+  "<p>Earlier this month, Nvidia chief executive Jensen Huang <a href='/articles/nvidia-jensen-huang-senate-testimony-chips-smuggled-china/'>told senators he believes the company's chips are being smuggled into China</a>.</p>",
+  "<h2>What happens next</h2>",
+  "<p>The Singapore case was adjourned to February 22, according to the AP. Singapore also appointed an inspector this month to examine the rapid financial growth and corporate activities of Megaspeed and three related companies. Senior Minister K. Shanmugam has said Singapore will not let itself be used as a route around other countries' export controls, the AP reported.</p>",
+  "<p>A charge is an allegation, and nothing has been proven in court.</p>"
+ ],
+ "sources": [
+  {
+   "publisher": "Singapore Police Force",
+   "title": "Megaspeed International Pte Ltd Charged For Conspiring To Illegally Transfer Servers Containing Nvidia Chips, Which Were Benefits Of Criminal Conduct",
+   "date": "December 28, 2026",
+   "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
+  },
+  {
+   "publisher": "NPR (The Associated Press)",
+   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "date": "December 28, 2026",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Has Megaspeed been charged in the United States?",
+   "a": "No. The Associated Press reported that Megaspeed has been named in a U.S. criminal investigation but has not been charged in the U.S. case. The Singapore charges filed December 28, 2026 do not involve U.S. export controls."
+  }
+ ]
+}

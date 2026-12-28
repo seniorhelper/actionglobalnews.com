@@ -1,0 +1,50 @@
+{
+ "slug": "doctors-moral-injury-immigrant-patients-ice-fear-study",
+ "type": "brief",
+ "section": "Health",
+ "kicker": "Health · Brief",
+ "published": "2026-12-28T09:10:00-07:00",
+ "title": "Doctors report moral injury treating patients who fear ICE",
+ "h1": "Doctors say fear of immigration arrests is changing how they treat patients, and it is wearing on them",
+ "description": "A study of 38 U.S. doctors found many feel moral injury as immigrant patients skip care over ICE fears, NPR and CPR News reported on December 28, 2026.",
+ "standfirst": "Researchers including a University of Colorado physician interviewed doctors nationwide. Many described changing treatment plans so patients could stay home, and feeling powerless to give proper care.",
+ "keywords": "moral injury doctors, ICE hospitals, immigrant patients health care, JAMA Internal Medicine study, Lilia Cervantes, Aurora Colorado doctors, AMA moral injury policy",
+ "takeaways": [
+  "Researchers interviewed 38 doctors across the U.S. for a study published in July 2026 in JAMA Internal Medicine.",
+  "Doctors described swapping in-office injections for pills and moving check-ups to telehealth so fearful patients could avoid trips.",
+  "The American Medical Association adopted a policy on November 9, 2026 calling moral injury a distinct threat to physician well-being."
+ ],
+ "body": [
+  "<p>Doctors who treat immigrant patients say fear of immigration arrests is disrupting care and leaving the doctors themselves distressed, according to a report by Colorado Public Radio and KFF Health News <a href='https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury' target='_blank' rel='noopener nofollow'>published by NPR</a> on Monday, December 28.</p>",
+  "<h2>What did the study find?</h2>",
+  "<p>The report centers on a study published in July in the journal JAMA Internal Medicine. Researchers interviewed 38 doctors around the country, most of them specialists in internal or family medicine, about how stepped-up Immigration and Customs Enforcement activity was affecting their work.</p>",
+  "<p>Many described moral injury, a kind of psychological distress. Dr. Lilia Cervantes, a study author and director of immigrant health at the University of Colorado's Anschutz School of Medicine, described it to NPR as the sense of being unable to give the care a patient needs because of outside forces.</p>",
+  "<p>Doctors told the researchers they had changed treatment plans to cut down on patients' trips out of the house. Examples included replacing a medication injected at the office with a pill taken at home, and holding check-ups by telehealth, even when they were unsure that was clinically adequate. Some also reported high turnover among frontline staff.</p>",
+  "<h2>What is behind the fear?</h2>",
+  "<p>On January 20, 2025, the Department of Homeland Security rescinded a 2021 policy that barred immigration enforcement in or near hospitals, clinics and shelters, NPR reported. Dr. Apoorva Ram, a primary care physician in Aurora who was interviewed for the study, said many of her immigrant patients canceled or changed appointments.</p>",
+  "<p>The department did not address the study's findings directly. A spokesman told NPR it is focused on protecting Americans from criminals who are in the country illegally.</p>",
+  "<h2>What should readers keep in mind?</h2>",
+  "<p>The study is based on interviews, not a survey of all doctors. Cervantes acknowledged that people who chose to take part may have been more eager to share their experiences than those who declined.</p>",
+  "<p>The concern is not limited to immigration. On November 9, the American Medical Association's House of Delegates <a href='https://www.ama-assn.org/press-center/ama-press-releases/moral-injury-distinct-threat-physician-well-being' target='_blank' rel='noopener nofollow'>adopted a policy</a> classifying moral injury as a \"distinct and significant threat\" to the well-being of physicians, residents and medical students. The AMA said moral injury is different from burnout and directed the group to develop recommendations for addressing it.</p>"
+ ],
+ "sources": [
+  {
+   "publisher": "NPR (Colorado Public Radio and KFF Health News)",
+   "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
+   "date": "December 28, 2026",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury"
+  },
+  {
+   "publisher": "American Medical Association",
+   "title": "Moral injury is a distinct threat to physician well-being",
+   "date": "November 9, 2026",
+   "url": "https://www.ama-assn.org/press-center/ama-press-releases/moral-injury-distinct-threat-physician-well-being"
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is moral injury in medicine?",
+   "a": "The American Medical Association describes it as harm that occurs when systemic constraints force health professionals to act in ways that conflict with their moral beliefs and professional obligations. The AMA says it is distinct from burnout."
+  }
+ ]
+}

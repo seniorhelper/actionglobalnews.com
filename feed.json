@@ -6,6 +6,54 @@
  "language": "en-US",
  "items": [
   {
+   "id": "https://actionglobalnews.com/articles/colorado-lottery-unclaimed-prizes-5-million-drawing-games-180-days/",
+   "url": "https://actionglobalnews.com/articles/colorado-lottery-unclaimed-prizes-5-million-drawing-games-180-days/",
+   "title": "More than $5 million in Colorado Lottery drawing prizes went unclaimed last year, and players have 180 days to collect",
+   "summary": "The lottery's director says many players toss tickets once a jackpot is won and miss smaller prizes. Slower sales could also leave less money for outdoor programs.",
+   "date_published": "2026-12-28T09:11:00-07:00",
+   "date_modified": "2026-12-28T09:11:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Colorado"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/doctors-moral-injury-immigrant-patients-ice-fear-study/",
+   "url": "https://actionglobalnews.com/articles/doctors-moral-injury-immigrant-patients-ice-fear-study/",
+   "title": "Doctors say fear of immigration arrests is changing how they treat patients, and it is wearing on them",
+   "summary": "Researchers including a University of Colorado physician interviewed doctors nationwide. Many described changing treatment plans so patients could stay home, and feeling powerless to give proper care.",
+   "date_published": "2026-12-28T09:10:00-07:00",
+   "date_modified": "2026-12-28T09:10:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Health"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/singapore-charges-megaspeed-576-nvidia-servers-161-million/",
+   "url": "https://actionglobalnews.com/articles/singapore-charges-megaspeed-576-nvidia-servers-161-million/",
+   "title": "Singapore charges cloud firm Megaspeed over the transfer of 576 servers with Nvidia chips",
+   "summary": "Megaspeed is the seventh company charged in Singapore's server fraud investigation. The case is separate from a U.S. probe into whether Nvidia chips were routed to China.",
+   "date_published": "2026-12-28T09:09:00-07:00",
+   "date_modified": "2026-12-28T09:09:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Technology"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/us-strikes-havana-shipyard-cuba-severs-diplomatic-relations/",
+   "url": "https://actionglobalnews.com/articles/us-strikes-havana-shipyard-cuba-severs-diplomatic-relations/",
+   "title": "The U.S. bombs a military shipyard in Havana, and Cuba breaks off diplomatic relations",
+   "summary": "It is the first U.S. bombing of Cuba since 1961. Washington says it destroyed a drone program; Havana calls the attack limited and unjustified, and most governments that have commented condemned it.",
+   "date_published": "2026-12-28T09:08:00-07:00",
+   "date_modified": "2026-12-28T09:08:00-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "World"
+   ]
+  },
+  {
    "id": "https://actionglobalnews.com/articles/colorado-job-postings-growth-35th-third-quarter-2026-chamber-report/",
    "url": "https://actionglobalnews.com/articles/colorado-job-postings-growth-35th-third-quarter-2026-chamber-report/",
    "title": "Colorado's job postings are growing more slowly than the nation's, and restaurants and retail are lagging",
@@ -435,54 +483,6 @@
    "image": "https://actionglobalnews.com/images/agn-og.jpg",
    "tags": [
     "Colorado"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/china-fujian-expressway-tunnel-fire-kills-26-bus-passengers/",
-   "url": "https://actionglobalnews.com/articles/china-fujian-expressway-tunnel-fire-kills-26-bus-passengers/",
-   "title": "Truck fire in a Chinese expressway tunnel kills 26 people trapped on a bus behind it",
-   "summary": "Chinese state media say a truck's tires caught fire inside a tunnel in Fujian province and the driver drove off with the cab, leaving the burning trailer behind. All 26 people who died were on a long-distance bus stopped behind it.",
-   "date_published": "2026-12-06T16:53:00-07:00",
-   "date_modified": "2026-12-06T16:53:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "World"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/us-stock-exchanges-launch-23-5-overnight-trading-nasdaq-nyse-arca/",
-   "url": "https://actionglobalnews.com/articles/us-stock-exchanges-launch-23-5-overnight-trading-nasdaq-nyse-arca/",
-   "title": "U.S. stock exchanges open an overnight session, moving trading to 23 hours a day, five days a week",
-   "summary": "Nasdaq and NYSE Arca add a 9 p.m. to 4 a.m. Eastern session beginning Sunday night. The regular 9:30 a.m. to 4 p.m. day is unchanged, and many traders say they will not staff the new hours.",
-   "date_published": "2026-12-06T16:50:00-07:00",
-   "date_modified": "2026-12-06T16:50:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Business"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/cities-incident-command-medicaid-work-requirements-boston-portland/",
-   "url": "https://actionglobalnews.com/articles/cities-incident-command-medicaid-work-requirements-boston-portland/",
-   "title": "Boston and Portland are running Medicaid work requirements like an emergency, using disaster incident command",
-   "summary": "Health officials in a few large cities are borrowing a wildfire-era emergency system to coordinate hospitals, clinics and agencies before new Medicaid work rules start in January. Their worry is that eligible people will lose coverage over paperwork.",
-   "date_published": "2026-12-05T13:04:00-07:00",
-   "date_modified": "2026-12-05T13:04:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Health"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/pakistan-reko-diq-mine-attack-balochistan-hostages-killed/",
-   "url": "https://actionglobalnews.com/articles/pakistan-reko-diq-mine-attack-balochistan-hostages-killed/",
-   "title": "Gunmen storm the Reko Diq mining camp in Pakistan's Balochistan, and eight hostages and a soldier are reported killed",
-   "summary": "Armed separatists stormed a camp at one of the world's largest undeveloped copper and gold deposits and took workers hostage, including foreigners. Pakistan said Saturday night that its operation had ended, with three foreign workers, five Pakistani hostages and a soldier among the dead.",
-   "date_published": "2026-12-05T13:01:00-07:00",
-   "date_modified": "2026-12-05T13:01:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "World"
    ]
   }
  ]
