@@ -1,0 +1,62 @@
+{
+ "slug": "google-gemini-4-code-stolen-hydrogen-carbon-testing-environment",
+ "type": "brief",
+ "section": "Technology",
+ "kicker": "Technology · Brief",
+ "published": "2026-12-29T14:26:37-07:00",
+ "title": "Google says attacker stole code for two Gemini 4 models",
+ "h1": "Google says an attacker copied code from two Gemini models during a Christmas break-in",
+ "description": "Alphabet disclosed December 29, 2026 that an intruder copied code from Gemini 4 Hydrogen and Gemini 4 Carbon on December 24 and 25. What is known so far.",
+ "standfirst": "Alphabet reported the theft to securities regulators as a material cybersecurity incident. Google says it found no sign that customer, user or training data was accessed.",
+ "keywords": "Google Gemini breach, Gemini 4 Hydrogen, Gemini 4 Carbon, Gemini code stolen, Alphabet 8-K cybersecurity incident",
+ "takeaways": [
+  "The intrusion took place on December 24 and 25, 2026, in a standalone cloud testing environment.",
+  "Code was copied from versions of Gemini 4 Hydrogen and Gemini 4 Carbon.",
+  "Google says it has blocked the access and found no unauthorized access to customer or user data."
+ ],
+ "body": [
+  "<p>Google said Tuesday, December 29, that an attacker broke into a cloud testing environment and copied code from versions of two of its artificial intelligence models, Gemini 4 Hydrogen and Gemini 4 Carbon. The company described the December 24 and 25 intrusion in <a href='https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/' target='_blank' rel='noopener nofollow'>a blog post</a>, and parent company Alphabet reported it in <a href='https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm' target='_blank' rel='noopener nofollow'>a filing with the Securities and Exchange Commission</a>.</p>",
+  "<p>Alphabet filed the notice under the SEC heading for material cybersecurity incidents.</p>",
+  "<h2>How did the attacker get in?</h2>",
+  "<p>Google said the intruder took advantage of a vulnerability involving an employee's credential. It did not explain the weakness or say how the credential was exposed. The company said it has cut off the attacker's access and sees no evidence that an insider was involved or that the models were altered.</p>",
+  "<h2>Was user data exposed?</h2>",
+  "<p>Google said it has found no sign of unauthorized access to customer, user or training data. It also said nothing indicates that its other models, including unreleased ones, were reached, and that its products are working normally.</p>",
+  "<h2>What is still unknown?</h2>",
+  "<p>Google has not named a suspect or said how much code was taken. <a href='https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach' target='_blank' rel='noopener nofollow'>The Next Web noted</a> that the company refers to code but does not mention model weights, the values a model learns in training. The distinction matters because someone with the weights and enough computing power could run a copy of the model.</p>",
+  "<p>Google said it has seen \"a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies.\" Distilling means using one model's answers to train another.</p>",
+  "<h2>What happens next</h2>",
+  "<p>Google said it is working with law enforcement to investigate and identify the attacker. Alphabet shares fell 1.6% on Tuesday, <a href='https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html' target='_blank' rel='noopener nofollow'>CNBC reported</a>. Neither the blog post nor the filing asks Gemini users to take any action. Our earlier guide covers <a href='/articles/gemini-4-argon-rollout-business-pricing/'>another model in the Gemini 4 family, Argon</a>.</p>"
+ ],
+ "sources": [
+  {
+   "publisher": "Google",
+   "title": "Unauthorized exfiltration from a testing environment",
+   "date": "December 29, 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+  },
+  {
+   "publisher": "Alphabet Inc. (SEC filing)",
+   "title": "Form 8-K, Item 1.05, Material Cybersecurity Incidents",
+   "date": "December 29, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
+  },
+  {
+   "publisher": "CNBC",
+   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+   "date": "December 29, 2026",
+   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+  },
+  {
+   "publisher": "The Next Web",
+   "note": "report on the Gemini 4 code theft and what Google has not disclosed",
+   "date": "December 29, 2026",
+   "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Was Gemini user data stolen in the December 2026 breach?",
+   "a": "Google said it found no signs of unauthorized access to customer, user or training data. It said the attacker copied code from versions of two Gemini 4 models."
+  }
+ ]
+}

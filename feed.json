@@ -6,6 +6,54 @@
  "language": "en-US",
  "items": [
   {
+   "id": "https://actionglobalnews.com/articles/ouray-crystal-reservoir-conveyance-act-signed-forest-service/",
+   "url": "https://actionglobalnews.com/articles/ouray-crystal-reservoir-conveyance-act-signed-forest-service/",
+   "title": "A new federal law gives Ouray the reservoir that the Forest Service drained in 2024",
+   "summary": "The city gets Crystal Reservoir, also called Crystal Lake, at no charge, along with responsibility for its dam. Assessments could last until about 2028, the mayor said.",
+   "date_published": "2026-12-29T14:28:37-07:00",
+   "date_modified": "2026-12-29T14:28:37-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Colorado"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/un-security-council-cuba-strike-emergency-meeting-no-action/",
+   "url": "https://actionglobalnews.com/articles/un-security-council-cuba-strike-emergency-meeting-no-action/",
+   "title": "The UN Security Council debates the U.S. strike on Cuba for more than three hours and takes no action",
+   "summary": "Many speakers condemned Monday's bombing of a Havana shipyard, while the U.S. ambassador defended it. The United States can veto any council resolution.",
+   "date_published": "2026-12-29T14:27:37-07:00",
+   "date_modified": "2026-12-29T14:27:37-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "World"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/google-gemini-4-code-stolen-hydrogen-carbon-testing-environment/",
+   "url": "https://actionglobalnews.com/articles/google-gemini-4-code-stolen-hydrogen-carbon-testing-environment/",
+   "title": "Google says an attacker copied code from two Gemini models during a Christmas break-in",
+   "summary": "Alphabet reported the theft to securities regulators as a material cybersecurity incident. Google says it found no sign that customer, user or training data was accessed.",
+   "date_published": "2026-12-29T14:26:37-07:00",
+   "date_modified": "2026-12-29T14:26:37-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Technology"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/johnson-johnson-talc-settlement-3-billion-first-payment-2027/",
+   "url": "https://actionglobalnews.com/articles/johnson-johnson-talc-settlement-3-billion-first-payment-2027/",
+   "title": "Johnson & Johnson will go ahead with its talc settlement and pay the first $3 billion in early 2027",
+   "summary": "The company says nearly all plaintiffs backed the deal over claims that its baby powder and other talc products caused ovarian cancer. J&J denies that its products caused the disease.",
+   "date_published": "2026-12-29T14:25:37-07:00",
+   "date_modified": "2026-12-29T14:25:37-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Business"
+   ]
+  },
+  {
    "id": "https://actionglobalnews.com/articles/colorado-lottery-unclaimed-prizes-5-million-drawing-games-180-days/",
    "url": "https://actionglobalnews.com/articles/colorado-lottery-unclaimed-prizes-5-million-drawing-games-180-days/",
    "title": "More than $5 million in Colorado Lottery drawing prizes went unclaimed last year, and players have 180 days to collect",
@@ -432,54 +480,6 @@
    "summary": "The annual Colorado Business Economic Outlook says the state's economy kept growing while hiring stalled. An aging population and a sharp drop in people moving to Colorado are holding back the workforce.",
    "date_published": "2026-12-08T12:29:00-07:00",
    "date_modified": "2026-12-08T12:29:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Colorado"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/afd-ulrich-siegmund-elected-saxony-anhalt-state-premier/",
-   "url": "https://actionglobalnews.com/articles/afd-ulrich-siegmund-elected-saxony-anhalt-state-premier/",
-   "title": "Germany's AfD wins its first state government as Ulrich Siegmund is elected in Saxony-Anhalt",
-   "summary": "Siegmund fell one vote short on the first ballot, then won the second with more votes than his own party holds. Chancellor Friedrich Merz called the result a profound turning point for Germany.",
-   "date_published": "2026-12-08T12:26:00-07:00",
-   "date_modified": "2026-12-08T12:26:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "World"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/nasa-roman-space-telescope-first-images-carina-nebula/",
-   "url": "https://actionglobalnews.com/articles/nasa-roman-space-telescope-first-images-carina-nebula/",
-   "title": "NASA shows the first seven images from the Nancy Grace Roman Space Telescope",
-   "summary": "The wide-field observatory launched on August 30 and is built to survey huge areas of sky quickly. NASA says the largest of the new images holds more than 10 billion pixels.",
-   "date_published": "2026-12-08T12:23:00-07:00",
-   "date_modified": "2026-12-08T12:23:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Science"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/eeoc-votes-end-eeo-1-workforce-demographic-reports/",
-   "url": "https://actionglobalnews.com/articles/eeoc-votes-end-eeo-1-workforce-demographic-reports/",
-   "title": "The EEOC votes to end the 60-year-old rule that made large employers report workers' race and sex",
-   "summary": "The commission's Republican majority says the yearly data collection is not needed to enforce anti-discrimination law and has been misused. The lone Democratic commissioner says dropping it will make discrimination harder to prove.",
-   "date_published": "2026-12-08T12:20:00-07:00",
-   "date_modified": "2026-12-08T12:20:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Business"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/jim-mora-sues-colorado-state-after-firing-for-cause/",
-   "url": "https://actionglobalnews.com/articles/jim-mora-sues-colorado-state-after-firing-for-cause/",
-   "title": "Fired football coach Jim Mora sues Colorado State and chancellor Tony Frank",
-   "summary": "The lawsuit, filed in Larimer County District Court, says CSU built a case against Mora to avoid paying about $8 million owed for a firing without cause. The university says it stands by the decision and will fight the claims.",
-   "date_published": "2026-12-06T16:56:00-07:00",
-   "date_modified": "2026-12-06T16:56:00-07:00",
    "image": "https://actionglobalnews.com/images/agn-og.jpg",
    "tags": [
     "Colorado"
