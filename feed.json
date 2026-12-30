@@ -6,6 +6,54 @@
  "language": "en-US",
  "items": [
   {
+   "id": "https://actionglobalnews.com/articles/judge-suspends-cftc-single-stock-perpetuals-kalshi-coinbase-bitnomial/",
+   "url": "https://actionglobalnews.com/articles/judge-suspends-cftc-single-stock-perpetuals-kalshi-coinbase-bitnomial/",
+   "title": "A federal judge suspends the approvals behind single-stock perpetuals on Kalshi, Coinbase and Bitnomial",
+   "summary": "The contracts let traders make leveraged bets on a share price without owning the stock. The judge said they probably belong under the SEC, not the agency that cleared them.",
+   "date_published": "2026-12-30T09:23:33-07:00",
+   "date_modified": "2026-12-30T09:23:33-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Business"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/us-measles-cases-9934-23rd-death-cdc-december-28-2026/",
+   "url": "https://actionglobalnews.com/articles/us-measles-cases-9934-23rd-death-cdc-december-28-2026/",
+   "title": "U.S. measles cases reach 9,934 as the CDC reports a 23rd death this year",
+   "summary": "The holiday update added 724 cases over 11 days, a slower pace than earlier in December. One infectious disease specialist says the true total is already well past 10,000.",
+   "date_published": "2026-12-30T09:22:33-07:00",
+   "date_modified": "2026-12-30T09:22:33-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Health"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/kashmir-snowfall-avalanches-25-dead-sonamarg-tourists-rescued/",
+   "url": "https://actionglobalnews.com/articles/kashmir-snowfall-avalanches-25-dead-sonamarg-tourists-rescued/",
+   "title": "At least 25 people have died in a week of heavy snow and avalanches in Indian Kashmir",
+   "summary": "Rescuers brought more than 1,000 stranded tourists and residents out of the resort of Sonamarg in a day. More snow is forecast for the first days of January.",
+   "date_published": "2026-12-30T09:21:33-07:00",
+   "date_modified": "2026-12-30T09:21:33-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "World"
+   ]
+  },
+  {
+   "id": "https://actionglobalnews.com/articles/colorado-learners-permit-driver-education-law-january-1-2027/",
+   "url": "https://actionglobalnews.com/articles/colorado-learners-permit-driver-education-law-january-1-2027/",
+   "title": "Colorado will require driver education before a learner’s permit for everyone under 21 starting Friday",
+   "summary": "A 2024 law taking effect on New Year’s Day ends the shortcuts that let many teens skip a full course. Anyone who already holds a permit is not affected.",
+   "date_published": "2026-12-30T09:20:33-07:00",
+   "date_modified": "2026-12-30T09:20:33-07:00",
+   "image": "https://actionglobalnews.com/images/agn-og.jpg",
+   "tags": [
+    "Colorado"
+   ]
+  },
+  {
    "id": "https://actionglobalnews.com/articles/ouray-crystal-reservoir-conveyance-act-signed-forest-service/",
    "url": "https://actionglobalnews.com/articles/ouray-crystal-reservoir-conveyance-act-signed-forest-service/",
    "title": "A new federal law gives Ouray the reservoir that the Forest Service drained in 2024",
@@ -435,54 +483,6 @@
    "image": "https://actionglobalnews.com/images/agn-og.jpg",
    "tags": [
     "Health"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/houthi-strike-kingdom-tower-riyadh-13-injured/",
-   "url": "https://actionglobalnews.com/articles/houthi-strike-kingdom-tower-riyadh-13-injured/",
-   "title": "A Houthi strike hits Riyadh's Kingdom Tower, injuring 13, as air raids pound Houthi-held Yemen",
-   "summary": "The landmark 302-meter tower, owned by Kingdom Holding Company, was hit early Wednesday after a Houthi warning to evacuate. Air strikes on Houthi-controlled Yemen intensified the same day.",
-   "date_published": "2026-12-09T11:45:00-07:00",
-   "date_modified": "2026-12-09T11:45:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "World"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/dragos-turntag-ics-malware-struvite-water-utility-plc-attacks/",
-   "url": "https://actionglobalnews.com/articles/dragos-turntag-ics-malware-struvite-water-utility-plc-attacks/",
-   "title": "July's attacks on U.S. water utilities were wider than known, Dragos says, naming new industrial malware TURNTAG",
-   "summary": "Industrial cybersecurity firm Dragos says the hackers behind July's lockouts at U.S. water plants also ran a quieter second wave that changed controller settings. The tool needed no exploit and no stolen passwords, only controllers reachable from the internet.",
-   "date_published": "2026-12-09T11:40:00-07:00",
-   "date_modified": "2026-12-09T11:40:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Technology"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/blm-leases-roan-plateau-oil-gas-parcels-colorado-december-sale/",
-   "url": "https://actionglobalnews.com/articles/blm-leases-roan-plateau-oil-gas-parcels-colorado-december-sale/",
-   "title": "BLM leases four Roan Plateau parcels for oil and gas drilling over objections from Colorado and conservation groups",
-   "summary": "The Bureau of Land Management sold leases on four Roan Plateau parcels that hold elk calving habitat, a rare cutthroat trout population and state-protected streams. Most of the other land offered in the same auction drew no bids.",
-   "date_published": "2026-12-09T11:35:00-07:00",
-   "date_modified": "2026-12-09T11:35:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Colorado"
-   ]
-  },
-  {
-   "id": "https://actionglobalnews.com/articles/colorado-economic-outlook-2027-leeds-forecast-13500-jobs/",
-   "url": "https://actionglobalnews.com/articles/colorado-economic-outlook-2027-leeds-forecast-13500-jobs/",
-   "title": "CU economists forecast 13,500 new Colorado jobs in 2027 after two flat years",
-   "summary": "The annual Colorado Business Economic Outlook says the state's economy kept growing while hiring stalled. An aging population and a sharp drop in people moving to Colorado are holding back the workforce.",
-   "date_published": "2026-12-08T12:29:00-07:00",
-   "date_modified": "2026-12-08T12:29:00-07:00",
-   "image": "https://actionglobalnews.com/images/agn-og.jpg",
-   "tags": [
-    "Colorado"
    ]
   }
  ]

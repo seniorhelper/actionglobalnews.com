@@ -1,0 +1,56 @@
+{
+ "slug": "us-measles-cases-9934-23rd-death-cdc-december-28-2026",
+ "type": "brief",
+ "section": "Health",
+ "kicker": "Health · Brief",
+ "published": "2026-12-30T09:22:33-07:00",
+ "title": "U.S. measles cases near 10,000 as CDC reports 23rd death",
+ "h1": "U.S. measles cases reach 9,934 as the CDC reports a 23rd death this year",
+ "description": "The CDC counted 9,934 confirmed U.S. measles cases, 1,025 hospitalizations and 23 deaths as of December 28, 2026. The next update is due January 8.",
+ "standfirst": "The holiday update added 724 cases over 11 days, a slower pace than earlier in December. One infectious disease specialist says the true total is already well past 10,000.",
+ "keywords": "measles cases 2026, CDC measles update, measles deaths 2026, measles hospitalizations, MMR coverage kindergarten",
+ "takeaways": [
+  "The CDC had 9,934 confirmed cases as of December 28, up from 2,289 in all of 2025.",
+  "Deaths rose to 23 from 22, and hospitalizations reached 1,025.",
+  "The next national update is scheduled for January 8, 2027."
+ ],
+ "body": [
+  "<p>The United States had recorded 9,934 confirmed measles cases in 2026 as of Monday, December 28, according to <a href='https://www.cdc.gov/measles/data-research/index.html' target='_blank' rel='noopener nofollow'>figures the Centers for Disease Control and Prevention posted Tuesday</a>. The whole of 2025 had 2,289.</p>",
+  "<p>The CDC also raised its count of measles-related deaths this year to 23, from 22 on December 18, and listed 1,025 hospitalizations, <a href='https://wkzo.com/2026/12/29/us-cdc-reports-23-measles-related-deaths-in-2026/' target='_blank' rel='noopener nofollow'>Reuters reported</a>.</p>",
+  "<h2>Is the outbreak slowing?</h2>",
+  "<p>It is too early to say. The update added 724 cases, fewer than any of the three before it, <a href='https://www.contagionlive.com/view/measles-update-december-29-2026' target='_blank' rel='noopener nofollow'>Contagion Live reported</a>. That works out to about 66 a day, compared with roughly 197 a day in the week ending December 17. But the new figures span 11 days that included a holiday, and the CDC describes its 2026 numbers as preliminary.</p>",
+  "<p>Dr. Amesh Adalja of the Johns Hopkins Center for Health Security told Reuters that many infections are never diagnosed and that the real number could be at least twice the official one. \"I don't think that we've peaked in the United States,\" he said.</p>",
+  "<h2>Who is being affected?</h2>",
+  "<p>Children under 5 have been hospitalized most often, at 19% of cases in that age group, Contagion Live reported from the CDC data. Across all ages, 97% of cases were in people who were unvaccinated or whose vaccination status was unknown.</p>",
+  "<p>Pennsylvania has reported 11 deaths, the most of any state, according to Reuters. Wisconsin has reported four, Indiana three, New York two, and Virginia and Ohio one each. Those add up to 22, one fewer than the national count. Adalja said a reporting lag could explain the gap.</p>",
+  "<p>The CDC says 92.4% of kindergartners had measles, mumps and rubella vaccine coverage in the 2025-2026 school year, down from 95.2% in 2019-2020. Coverage above 95% protects most people in a community, the agency says.</p>",
+  "<h2>What happens next</h2>",
+  "<p>Weekly CDC updates resume January 8. The country <a href='/articles/us-loses-measles-elimination-status-paho-mexico-bolivia/'>lost its measles elimination status</a> in November, and the CDC has since published <a href='/articles/cdc-plan-regain-measles-elimination-status-five-pillars/'>a framework for regaining it</a>. Anyone with questions about vaccination should ask a health care provider or check CDC guidance.</p>"
+ ],
+ "sources": [
+  {
+   "publisher": "Centers for Disease Control and Prevention",
+   "title": "Measles Cases and Outbreaks",
+   "date": "December 29, 2026",
+   "url": "https://www.cdc.gov/measles/data-research/index.html"
+  },
+  {
+   "publisher": "Reuters (via WKZO)",
+   "title": "US CDC reports 23rd measles-related death in 2026",
+   "date": "December 29, 2026",
+   "url": "https://wkzo.com/2026/12/29/us-cdc-reports-23-measles-related-deaths-in-2026/"
+  },
+  {
+   "publisher": "Contagion Live",
+   "title": "Measles Update: December 29, 2026",
+   "date": "December 29, 2026",
+   "url": "https://www.contagionlive.com/view/measles-update-december-29-2026"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How many measles cases has the U.S. had in 2026?",
+   "a": "The CDC had counted 9,934 confirmed cases as of December 28, 2026. The figure is preliminary and covers only confirmed cases reported to the agency."
+  }
+ ]
+}

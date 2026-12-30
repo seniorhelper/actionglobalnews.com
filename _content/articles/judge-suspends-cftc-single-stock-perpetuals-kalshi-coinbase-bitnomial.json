@@ -1,0 +1,50 @@
+{
+ "slug": "judge-suspends-cftc-single-stock-perpetuals-kalshi-coinbase-bitnomial",
+ "type": "brief",
+ "section": "Business",
+ "kicker": "Business · Brief",
+ "published": "2026-12-30T09:23:33-07:00",
+ "title": "Judge suspends stock perpetuals on Kalshi and Coinbase",
+ "h1": "A federal judge suspends the approvals behind single-stock perpetuals on Kalshi, Coinbase and Bitnomial",
+ "description": "A Manhattan federal judge on December 29, 2026, suspended CFTC approvals for single-stock perpetual contracts. The agency says it will appeal the order.",
+ "standfirst": "The contracts let traders make leveraged bets on a share price without owning the stock. The judge said they probably belong under the SEC, not the agency that cleared them.",
+ "keywords": "single-stock perpetuals, Kalshi stock perps, Coinbase stock perpetuals, Bitnomial, CFTC, Lorna Schofield, security-based swaps",
+ "takeaways": [
+  "The preliminary injunction was issued Tuesday, December 29, and the CFTC has until January 5 to comply.",
+  "Kalshi’s stock perpetuals had $10.75 billion in notional volume in November, according to the court.",
+  "The order covers contracts on individual stocks only; CFTC Chairman Michael Selig plans an appeal."
+ ],
+ "body": [
+  "<p>A federal judge in Manhattan on Tuesday, December 29, suspended the approvals that allowed Kalshi, Coinbase Derivatives and Bitnomial to list perpetual contracts tied to single stocks, <a href='https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi' target='_blank' rel='noopener nofollow'>Cointelegraph reported</a>. U.S. District Judge Lorna Schofield found that the Commodity Futures Trading Commission had probably gone beyond its authority.</p>",
+  "<p>The preliminary injunction gives the CFTC until January 5 to comply. It is not a final ruling on the case.</p>",
+  "<h2>What are stock perpetuals?</h2>",
+  "<p>They are contracts that follow a company's share price but never expire. Buyers put down a fraction of the position's value and do not own the shares. The CFTC's approvals took effect on November 3. Kalshi started offering the contracts that day, followed by Bitnomial on December 7 and Coinbase on December 15.</p>",
+  "<p>Kalshi alone recorded $10.75 billion of trading in them in November, according to the court. That is a notional figure, which counts the full value of the contracts and not the cash traders put up, <a href='https://stockanalysis.com/news/judge-blocks-kalshi-coinbase-stock-perpetuals/' target='_blank' rel='noopener nofollow'>Stock Analysis explained</a>.</p>",
+  "<h2>Why did the judge step in?</h2>",
+  "<p>The dispute is about which regulator is in charge. The CFTC treated the products as security futures, which it oversees jointly with the Securities and Exchange Commission. Schofield said they are more likely security-based swaps, because nothing requires them to settle on a set date. Those fall to the SEC, and small investors can buy them only on exchanges fully registered with that agency. None of the three platforms is.</p>",
+  "<p>She also raised concerns about borrowing. On Kalshi, $2,000 in margin could control roughly $12,900 to $13,300 of stock exposure. The usual limit for buying shares on margin is about $4,000 for the same money.</p>",
+  "<p>The challenge came from the Capital Markets Alliance Association, whose members include Cboe Global Markets and Citadel Securities. The SEC sided with the CFTC in opposing the injunction.</p>",
+  "<h2>What happens next</h2>",
+  "<p>CFTC Chairman Michael Selig said the agency will appeal, arguing that the court misunderstood how the products work. The order remains until a final judgment unless it is changed or lifted. It does not say what happens to positions that are already open, according to Stock Analysis, so customers should look for notices from their platform.</p>"
+ ],
+ "sources": [
+  {
+   "publisher": "Cointelegraph",
+   "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+   "date": "December 30, 2026",
+   "url": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi"
+  },
+  {
+   "publisher": "Stock Analysis",
+   "title": "Judge suspends Kalshi and Coinbase single-stock perpetuals, finding CFTC likely overstepped",
+   "date": "December 30, 2026",
+   "url": "https://stockanalysis.com/news/judge-blocks-kalshi-coinbase-stock-perpetuals/"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Does the ruling affect all perpetual futures?",
+   "a": "No. The injunction covers only perpetual contracts tied to single stocks on Kalshi, Coinbase Derivatives and Bitnomial."
+  }
+ ]
+}
