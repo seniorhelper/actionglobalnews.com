@@ -1,0 +1,57 @@
+{
+ "slug": "trump-signs-connected-vehicle-security-act-chinese-car-ban",
+ "type": "brief",
+ "section": "Business",
+ "kicker": "Business · Brief",
+ "published": "2026-12-31T14:58:17-07:00",
+ "title": "Chinese car ban signed into law, starts January 1, 2027",
+ "h1": "Trump signs a 15-year ban on Chinese cars, and the first rules start Friday",
+ "description": "The Connected Vehicle Security Act bars Chinese-made and Chinese-controlled cars from U.S. sale from January 1, 2027. Used cars people own are exempt.",
+ "standfirst": "The Connected Vehicle Security Act writes into law limits that until now rested on a federal rule and tariffs. Cars that people already own can still be sold.",
+ "keywords": "Connected Vehicle Security Act, Chinese car ban, H.R. 8730, BYD United States, Chinese electric vehicles ban 2027",
+ "takeaways": [
+  "The ban on Chinese-made and Chinese-controlled vehicles begins January 1, 2027.",
+  "Violations carry civil penalties of at least $1.5 million or five times the deal's value, whichever is greater.",
+  "The ban lasts 15 years, and the Commerce Department can renew it five years at a time."
+ ],
+ "body": [
+  "<p>President Donald Trump signed a law on Wednesday, December 30, that keeps Chinese cars out of the U.S. market for at least 15 years, <a href='https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html' target='_blank' rel='noopener nofollow'>CNBC reported</a>. It also covers vehicles tied to Russia, Iran and North Korea, <a href='https://www.cnn.com/2026/12/31/business/trump-china-car-ban-hnk' target='_blank' rel='noopener nofollow'>according to CNN</a>.</p>",
+  "<h2>What does the law ban, and when?</h2>",
+  "<p>The <a href='https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm' target='_blank' rel='noopener nofollow'>final text of the Connected Vehicle Security Act</a> sets out several stages:</p>",
+  "<ul><li><strong>January 1, 2027:</strong> no sale or import of vehicles mainly designed or built in a covered country, or by a company it controls.</li><li><strong>Model year 2027:</strong> no covered-country software running a car's connectivity or self-driving systems.</li><li><strong>January 1, 2030:</strong> the ban extends to connectivity hardware.</li><li><strong>December 31, 2032:</strong> most of the rules reach vehicles over 10,000 pounds. The import ban on those starts sooner.</li></ul>",
+  "<p>A carmaker counts as foreign-controlled if covered-country investors hold more than 25 percent of it. That limit drops to 20 percent in 2030. CNBC reported that lawmakers raised the threshold before passage, which spared Mercedes-Benz.</p>",
+  "<h2>Does it affect cars people already own?</h2>",
+  "<p>The resale ban does not apply to a vehicle that was already titled or registered to, and used by, a consumer. The Commerce Department can also approve exceptions if it finds no national security risk.</p>",
+  "<h2>Why now?</h2>",
+  "<p>Supporters say Chinese cars could collect data on American drivers and undercut U.S. factories. Critics say it shuts out cheaper electric models as U.S. companies drop some of theirs, according to CNBC. A 2025 federal rule and tariffs above 100 percent had already kept most Chinese brands away.</p>",
+  "<p>China's foreign ministry condemned the law on Thursday and said Beijing would protect its interests.</p>",
+  "<h2>What happens next</h2>",
+  "<p>The Commerce Department has 90 days to propose matching regulations and one year to finish them. News reports say the ban runs to 2042. The text ends it 15 years after enactment unless the department certifies that it is still needed.</p>"
+ ],
+ "sources": [
+  {
+   "publisher": "U.S. Government Publishing Office",
+   "title": "H.R. 8730, Connected Vehicle Security Act of 2026 (Enrolled Bill)",
+   "date": "Accessed December 31, 2026",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm"
+  },
+  {
+   "publisher": "CNBC",
+   "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+   "date": "December 31, 2026",
+   "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html"
+  },
+  {
+   "publisher": "CNN",
+   "title": "Trump signs law banning Chinese cars from US for 15 years",
+   "date": "December 31, 2026",
+   "url": "https://www.cnn.com/2026/12/31/business/trump-china-car-ban-hnk"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can I still sell a Chinese-made car I already own in the U.S.?",
+   "a": "The law's resale ban excludes vehicles that were already titled or registered to, and used by, a consumer."
+  }
+ ]
+}
